@@ -1,8 +1,8 @@
 window.REPORT_DATA = {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T08:21:19+09:00",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T08:24:32+09:00",
   "coverage": "최근 24시간 발표 중심",
-  "headline": "키르기스스탄 국가투자청, 한국 기업 지원 창구 ‘코리아데스크’ 개설",
+  "headline": "롯데호텔, 비슈케크 5성급 복합단지 프랜차이즈 추진",
   "sections": [
     {
       "id": "korea",
@@ -14,18 +14,39 @@ window.REPORT_DATA = {
             "한국",
             "키르기스스탄"
           ],
-          "title": "키르기스 코리아데스크 개설",
+          "title": "롯데호텔 비슈케크 개발 의향서",
           "bullets": [
             {
-              "text": "키르기스스탄 국가투자청이 한국 기업 지원 자문위 회의에서 코리아데스크를 개설했다고 Kabar가 28일 보도. 라브샨베크 사비로프 국가투자청장과 김광재 주키르기스스탄 대사 참석.",
-              "source": "Kabar",
-              "url": "https://ru.kabar.kg/news/sabirov-predstavil-investitsionnye-vozmozhnosti-kr-koreyskomu-biznesu/"
+              "text": "미디어펜이 29일 롯데호텔앤리조트·키르기스스탄 국가관광개발청·현지 투자사 LP 인베스트의 비슈케크 5성급 호텔 복합단지 조성 추진 보도.",
+              "source": "미디어펜",
+              "url": "https://www.mediapen.com/news/view/1140836"
             },
             {
-              "text": "한국 기업 관계자와 산업·에너지·인공지능 분야 협력 논의. 코리아데스크 운영 절차와 이번 회의에 따른 신규 투자계약 체결 여부 미발표."
+              "text": "현지 사업자 발표 기준 11월 9일 의향서 체결. LP 인베스트가 개발하고 롯데호텔이 브랜드와 운영 노하우를 제공하는 프랜차이즈 구상. 본계약 체결·착공·개관 일정 미확정."
             },
             {
-              "text": "대사 인사: 주키르기스스탄·주타지키스탄 한국 대사와 주한 양국 대사의 임명·부임·신임장·이임 신규 발표 미확인."
+              "text": "대사 인사: 양국 주재 한국대사 및 주한 양국 대사의 임명·부임·신임장 제정·이임 신규 발표 미확인."
+            }
+          ]
+        },
+        {
+          "tag": "[한국·우즈베키스탄]",
+          "countries": [
+            "한국",
+            "우즈베키스탄"
+          ],
+          "title": "KIND 타슈켄트 복합개발 협의",
+          "bullets": [
+            {
+              "text": "우즈베키스탄 코자예프 부총리와 한국해외인프라도시개발지원공사(KIND)의 타슈켄트 공항 인근 스마트 에어로시티 개발 구상 협의를 UzDaily.uz가 29일 보도.",
+              "source": "UzDaily.uz",
+              "url": "https://www.uzdaily.uz/en/uzbekistan-and-kind-discuss-smart-aerocity-development-project/"
+            },
+            {
+              "text": "경제특구 최소 100헥타르를 포함한 마스터플랜과 예비타당성조사·사업 로드맵의 연내 제출 기대. 개발계약·착공 일정 미발표."
+            },
+            {
+              "text": "우즈베키스탄 재건개발기금과 KIND의 공동투자회사 설립안 및 우르겐치 공항 현대화 사업에 대한 KIND의 재무적 투자 참여 가능성도 협의."
             }
           ]
         }
@@ -36,20 +57,23 @@ window.REPORT_DATA = {
       "title": "② 타지키스탄·키르기스스탄",
       "items": [
         {
-          "tag": "[키르기스스탄·타지키스탄]",
+          "tag": "[타지키스탄·우즈베키스탄]",
           "countries": [
-            "키르기스스탄",
-            "타지키스탄"
+            "타지키스탄",
+            "우즈베키스탄"
           ],
-          "title": "키르기스 광업 투자협정 2건",
+          "title": "일부 화물차 통행료 면제 합의",
           "bullets": [
             {
-              "text": "키르기스스탄 바키트 시디코프 경제통상부 장관이 26일 두샨베 광업·금속 포럼에서 2023~2026년 광업 투자협정 2건, 합계 4억 5,000만 달러 체결 실적을 발표했다고 Trend가 28일 보도.",
-              "source": "Trend",
-              "url": "https://www.trend.az/casia/kyrgyzstan/4251748.html"
+              "text": "우즈베키스탄 투자산업통상부에 따르면 양국 실무단이 12월 1일부터 일부 품목 운송 화물차의 도로통행료를 면제하기로 합의했다고 Yuz.uz가 29일 보도.",
+              "source": "Yuz.uz",
+              "url": "https://yuz.uz/ru/news/uzbekistan-i-tadjikistan-dogovorilis-s-1-dekabrya-otmenit-dorojne-i-terminalne-sbor-dlya-perevozchikov-ryada-gruzov"
             },
             {
-              "text": "협정별 투자금 집행액과 착공 여부 미확인. 타지키스탄과는 광물 탐사·가공 등을 협력 가능 분야로 제시."
+              "text": "양국이 합의한 무상 운행허가 쿼터 내에서 석탄·소금·시멘트·클링커·자철석·석회석·황토 운송 차량에 적용. 타지키스탄 내 해당 차량의 터미널 이용료도 같은 날부터 면제."
+            },
+            {
+              "text": "합의 이행을 위한 공동 로드맵 수립 및 관계부처 상시 정보 교환 추진."
             }
           ]
         },
@@ -58,15 +82,18 @@ window.REPORT_DATA = {
           "countries": [
             "타지키스탄"
           ],
-          "title": "파트호보드 수력발전소 복구 검토",
+          "title": "EFSD 타지키스탄 투자 확대 구상",
           "bullets": [
             {
-              "text": "타지키스탄 달레르 주마 에너지수자원부 장관이 27일 타지카바드의 파트호보드 소수력발전소를 점검하고 복구·재가동 준비를 지시했다고 Avesta.tj가 28일 보도.",
-              "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/11/28/v-tadzhikabade-obsudili-vosstanovlenie-ges-fathobod/"
+              "text": "유라시아안정화개발기금(EFSD) 야로슬라프 만드론 총괄이사가 29일 Khovar 인터뷰에서 2027~2031년 전략 초안에 따른 타지키스탄 인프라 투자협력 확대 계획 설명.",
+              "source": "Khovar",
+              "url": "https://khovar.tj/rus/2026/11/yaroslav-mandron-efsr-nameren-rasshirit-investitsionnoe-sotrudnichestvo-s-tadzhikistanom/"
             },
             {
-              "text": "설계용량 282kW. 2024년 토석류 피해로 가동 중단. 복구 예산·입찰·재가동 일정 미발표."
+              "text": "두샨베 전력망 현대화와 관개·도시 급수, 교통 사업 협의. 개별 사업 승인·약정액 미발표."
+            },
+            {
+              "text": "기존 재정 안정화 대출은 승인액 2억 달러 중 1차분 1억 달러 송금 완료."
             }
           ]
         },
@@ -75,33 +102,32 @@ window.REPORT_DATA = {
           "countries": [
             "키르기스스탄"
           ],
-          "title": "연말 연료 재고와 보조금 유지",
+          "title": "녹색기후기금 지원 협의",
           "bullets": [
             {
-              "text": "키르기스스탄 내각이 27일 수급회의에서 운송 중인 물량을 포함한 휘발유·경유 재고가 연말까지 충분하다고 평가했다고 Kabar가 28일 보도.",
-              "source": "Kabar",
-              "url": "https://ru.kabar.kg/news/kasymaliev-provel-soveshhanie-po-voprosam-obespecheniya-gsm/"
+              "text": "키르기스스탄 경제통상부 투마노프 차관이 27일 녹색기후기금(GCF) 대표단 등과 재생에너지·에너지 효율·농업 기후적응을 위한 금융·기술 지원을 협의했다고 Economist.kg가 29일 보도.",
+              "source": "Economist.kg",
+              "url": "https://economist.kg/ekonomika/2026/11/29/kyrgyzstan-zelenoe-klimaticheskoe-finansirovanie/"
             },
             {
-              "text": "카스말리예프 내각 의장은 연료 가격 차액 보조 지속과 정유시설 현대화 방안 검토 지시. 재고량과 현대화 사업비 미발표."
+              "text": "녹색분류체계 적용과 현지 금융기관 협력 확대 논의. 개별 사업·지원 규모·지원 일정 미발표."
             }
           ]
         },
         {
-          "tag": "[타지키스탄·벨기에]",
+          "tag": "[키르기스스탄]",
           "countries": [
-            "타지키스탄",
-            "벨기에"
+            "키르기스스탄"
           ],
-          "title": "벨기에 기업과 에너지 효율 투자 협의",
+          "title": "EU 가상자산 부문 제재 검토",
           "bullets": [
             {
-              "text": "타지키스탄 국가투자·국유재산관리위원회 제1부위원장이 27일 벨기에 Cofic NV 대표와 투자 기회, 연료 효율 개선 및 배출 저감 경험을 논의했다고 Avesta.tj가 28일 보도.",
-              "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/11/28/tadzhikistan-obsudil-investitsii-s-belgijskoj-cofic-nv/"
+              "text": "Kaktus.media가 29일 EU의 제22차 대러 제재 패키지 초안과 관련해 키르기스스탄 가상자산 부문 전반에 대한 제한 방안이 검토되고 있다고 보도.",
+              "source": "Kaktus.media",
+              "url": "https://kaktus.media/doc/557642_evrosouz_rassmatrivaet_vvedenie_sankciy_protiv_vsego_kriptovalutnogo_sektora_kyrgyzstana.html"
             },
             {
-              "text": "양측은 협의 지속 의사 표명. 사업명·투자액·계약 체결 여부 미발표."
+              "text": "국가 단위 가상자산 부문 제한 근거는 7월 제21차 패키지에 마련. 키르기스스탄의 최종 지정 및 시행일 미확인."
             }
           ]
         }
@@ -112,39 +138,39 @@ window.REPORT_DATA = {
       "title": "③ 국제경제·전쟁",
       "items": [
         {
-          "tag": "[러시아·우크라이나]",
+          "tag": "[사우디아라비아·러시아·카자흐스탄]",
           "countries": [
+            "사우디아라비아",
             "러시아",
-            "우크라이나"
+            "카자흐스탄"
           ],
-          "title": "러·우 공습과 원유 수송시설 동향",
+          "title": "OPEC+ 산유량 결정 후속 회의",
           "bullets": [
             {
-              "text": "AP가 28일 우크라이나 당국을 인용해 러시아의 무인기 공격으로 우크라이나에서 민간인 최소 10명이 사망했다고 보도.",
-              "source": "AP",
-              "url": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
+              "text": "사우디아라비아·러시아·카자흐스탄 등이 참여한 OPEC+가 29일 장관회의에서 후속 산유량을 2027년 6월 6일 회의 또는 시장 여건에 따라 그 이전에 결정하기로 합의.",
+              "source": "Interfax",
+              "url": "https://www.interfax.ru/business/1132132"
             },
             {
-              "text": "러시아 사마라주 주지사는 역내 산업시설 피격 시도를 발표. 원유 수송시설의 구체적 피해와 수송 차질 여부 미확인."
+              "text": "최대지속가능생산능력 평가 결과를 2027년 생산 기준의 참고자료로 채택. 일부 회원국 요청에 따른 독립 자문진과의 추가 협의는 2027년 3월 말까지 마무리 예정."
             }
           ]
         },
         {
-          "tag": "[이라크·이란·시리아]",
+          "tag": "[이란·미국]",
           "countries": [
-            "이라크",
             "이란",
-            "시리아"
+            "미국"
           ],
-          "title": "이라크 북부 원유 수출 통제 강화",
+          "title": "이란 리알화 시장환율 최저",
           "bullets": [
             {
-              "text": "El País가 28일 이라크 국영통신을 인용해 이라크 연방 국경부대가 26일 쿠르드 자치정부가 관리하던 시리아·이란 접경 통과지점 두 곳을 폐쇄했다고 보도.",
-              "source": "El País",
-              "url": "https://elpais.com/internacional/2026-11-28/el-gobierno-iraqui-intenta-recuperar-el-control-de-su-petroleo-frente-a-los-kurdos-y-las-milicias.html"
+              "text": "미국의 이란 항만 봉쇄와 제재가 이어지는 가운데 AP가 29일 이란 환전소의 달러당 환율이 300만 리알에 이르러 리알화 가치가 사상 최저를 기록했다고 보도.",
+              "source": "AP",
+              "url": "https://apnews.com/article/west-bank-gaza-israel-november-29-2026-3c8ad3d80773d80de6ed5968ae912c75"
             },
             {
-              "text": "이라크 총리의 원유 관리 명령에 따라 쿠르드 자치정부의 원유 수출 허가는 연방 부처를 경유. 자치정부는 조치에 반발하며 협상 요청."
+              "text": "이란 중앙은행 공식 환율은 달러당 약 196만 리알로, 환전소 시세와 격차."
             }
           ]
         }
@@ -155,39 +181,37 @@ window.REPORT_DATA = {
       "title": "④ 인근국",
       "items": [
         {
-          "tag": "[카자흐스탄·러시아]",
+          "tag": "[투르크메니스탄]",
           "countries": [
-            "카자흐스탄",
-            "러시아"
+            "투르크메니스탄"
           ],
-          "title": "카스피 송유관 연간 수송 감소 예상",
+          "title": "경유 화물 물동량 15% 증가",
           "bullets": [
             {
-              "text": "러시아 트란스네프트 부사장이 카자흐스탄의 주요 원유 수출로인 카스피 송유관 컨소시엄(CPC)의 2026년 수송량이 전년보다 소폭 감소할 것으로 예상했다고 Interfax가 28일 보도.",
-              "source": "Interfax",
-              "url": "https://www.interfax.ru/business/1132020"
+              "text": "Trend.az가 29일 투르크메니스탄 관세청 자료를 인용해 1~10월 경유 화물이 660만 톤을 넘어 전년 동기 대비 15% 증가했다고 보도.",
+              "source": "Trend.az",
+              "url": "https://www.trend.az/casia/turkmenistan/4251882.html"
             },
             {
-              "text": "2025년 수송 실적은 7,050만 톤. 2026년 확정 수송량과 예상 감소 폭 미발표."
+              "text": "같은 기간 국경 검문소를 거친 전체 화물은 1,800만 톤 이상으로 10% 증가. 수출입 화물은 8.5% 증가."
             }
           ]
         },
         {
-          "tag": "[투르크메니스탄·우즈베키스탄·아제르바이잔]",
+          "tag": "[카자흐스탄·프랑스]",
           "countries": [
-            "투르크메니스탄",
-            "우즈베키스탄",
-            "아제르바이잔"
+            "카자흐스탄",
+            "프랑스"
           ],
-          "title": "카스피 전자통관 시범운송 점검",
+          "title": "카자흐·프랑스 교역 39% 증가",
           "bullets": [
             {
-              "text": "국제도로운송연맹(IRU)이 아시가바트 수송·통과회랑 회의에서 투르크메니스탄·우즈베키스탄·아제르바이잔을 연결한 전자 국제도로운송 통관(eTIR) 사례를 소개했다고 Trend가 28일 보도.",
-              "source": "Trend",
-              "url": "https://www.trend.az/casia/turkmenistan/4251724.html"
+              "text": "Trend.az가 29일 카자흐스탄 국가통계국 자료를 집계해 1~9월 프랑스와의 교역액이 48억 3,000만 달러로 전년 동기 대비 39% 증가했다고 보도.",
+              "source": "Trend.az",
+              "url": "https://www.trend.az/casia/kazakhstan/4251971.html"
             },
             {
-              "text": "투르크멘바시항과 투르크메니스탄·우즈베키스탄 국경의 파라프 검문소를 잇는 해상·육상 시범운송 거리 1,200km 이상. 정규 운영 확대 일정 미발표."
+              "text": "카자흐스탄의 대프랑스 수출은 39억 3,000만 달러로 73.9% 증가. 수입은 9억 472만 달러로 25.7% 감소."
             }
           ]
         }
@@ -200,13 +224,26 @@ window.REPORT_DATA = {
         {
           "tag": "",
           "countries": [
+            "타지키스탄",
+            "우즈베키스탄"
+          ],
+          "title": "",
+          "bullets": [
+            {
+              "text": "12월 1일 시행 예정인 화물차 통행료 면제의 품목별 무상 운행허가 쿼터와 터미널 이용료 세부 지침 공개 여부 확인 필요."
+            }
+          ]
+        },
+        {
+          "tag": "",
+          "countries": [
             "한국",
             "키르기스스탄"
           ],
           "title": "",
           "bullets": [
             {
-              "text": "키르기스스탄 국가투자청 코리아데스크의 기업 지원 범위, 공식 연락처 및 접수 절차 공개 여부 확인 필요."
+              "text": "롯데호텔 비슈케크 복합단지의 프랜차이즈 본계약 체결 및 착공 일정 공개 여부 확인 필요."
             }
           ]
         },
@@ -218,19 +255,7 @@ window.REPORT_DATA = {
           "title": "",
           "bullets": [
             {
-              "text": "키르기스스탄 경제통상부가 발표한 광업 투자협정 2건의 사업명과 투자금 집행 현황 공개 여부 확인 필요."
-            }
-          ]
-        },
-        {
-          "tag": "",
-          "countries": [
-            "타지키스탄"
-          ],
-          "title": "",
-          "bullets": [
-            {
-              "text": "파트호보드 수력발전소 복구 재원, 입찰 공고 및 재가동 일정 공개 여부 확인 필요."
+              "text": "EU 제22차 대러 제재 패키지의 채택 여부와 키르기스스탄 가상자산 부문 지정·시행일 확인 필요."
             }
           ]
         }
@@ -238,6 +263,6 @@ window.REPORT_DATA = {
     }
   ],
   "notes": [
-    "수집 구간 내 한·타지키스탄 신규 산업·통상 협력 보도 미확인."
+    "수집 구간 내 한·타지키스탄의 신규 고위급 면담·협력 발표 미확인."
   ]
 };
