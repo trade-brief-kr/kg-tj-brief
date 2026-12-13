@@ -1,90 +1,88 @@
 window.REPORT_DATA = {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T08:18:39+09:00",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:23:54+09:00",
   "coverage": "최근 24시간 발표 중심",
-  "headline": "KOICA 지원 키르기스스탄 남부 40개 마을 개발 2단계 착수",
+  "headline": "키르기스스탄 등 유라시아경제연합 5개국, 1월 공동 전력거래 개시 준비",
   "sections": [
     {
       "id": "korea",
       "title": "① 한국 관련 외교·인사",
-      "items": [
-        {
-          "tag": "[한국·키르기스스탄]",
-          "countries": [
-            "한국",
-            "키르기스스탄"
-          ],
-          "title": "남부 40개 마을 개발 착수",
-          "bullets": [
-            {
-              "text": "이코노미스트가 12일 한국국제협력단(KOICA)이 재정을 지원하고 굿네이버스 키르기스스탄이 수행하는 농촌개발 2단계 사업 보도. 8일 오시에서 출범식 개최.",
-              "source": "Economist.kg",
-              "url": "https://economist.kg/potok-grantov-i-kreditov/2026/12/12/na-iuge-kyrgyzstana-zapustili-proekt-razvitiia-40-sel-s-biudzhetom-v-9-mln/"
-            },
-            {
-              "text": "2026~2030년 2단계 총예산 900만 달러, 오시·바트켄·잘랄아바드주 40개 마을 대상. 농산물 가공 지원과 물류센터 건설 계획, 공사 발주 일정 미발표."
-            }
-          ]
-        },
-        {
-          "tag": "[한국·키르기스스탄]",
-          "countries": [
-            "한국",
-            "키르기스스탄"
-          ],
-          "title": "종축개량 공동사업 협약",
-          "bullets": [
-            {
-              "text": "이코노미스트가 12일 키르기스스탄 축산초지연구소와 한국 해외농업기술개발사업(KOPIA) 현지센터의 2027~2029년 종축개량 공동사업 협약 보도. 양 기관은 9일 키르기스스탄 농업부에서 서명.",
-              "source": "Economist.kg",
-              "url": "https://economist.kg/agriculture/2026/12/12/iuzhnaia-koreia-pomozhet-kyrgyzstanu-razvivat-plemennoe-zhivotnovodstvo/"
-            },
-            {
-              "text": "시범 마을에 인공수정센터와 장비를 지원하고 현지 전문가를 교육할 계획으로, 사업비와 조달 일정 미발표."
-            }
-          ]
-        },
-        {
-          "tag": "[한국·타지키스탄]",
-          "countries": [
-            "한국",
-            "타지키스탄"
-          ],
-          "title": "한·타지키스탄 치안 협의",
-          "bullets": [
-            {
-              "text": "호바르가 12일 알람쇼조다 타지키스탄 내무부 제1차관과 김동원 한국 경찰청장의 9일 방한 면담 및 치안·범죄 대응 협의 보도.",
-              "source": "Khovar",
-              "url": "https://khovar.tj/rus/2026/12/tadzhikistan-i-respublika-koreya-ukreplyayut-sotrudnichestvo-v-sfere-borby-s-prestupnostyu/"
-            },
-            {
-              "text": "기관 간 실무 접촉과 경험 교류 논의 단계로, 신규 협력 문서 서명 및 이행 일정 미발표."
-            },
-            {
-              "text": "대사 인사: 양국 주재 한국대사 및 주한 양국 대사의 임명·부임·신임장·이임 신규 발표 미확인."
-            }
-          ]
-        }
-      ]
+      "items": []
     },
     {
       "id": "kg_tj",
       "title": "② 타지키스탄·키르기스스탄",
       "items": [
         {
+          "tag": "[키르기스스탄·카자흐스탄·러시아·벨라루스·아르메니아]",
+          "countries": [
+            "키르기스스탄",
+            "카자흐스탄",
+            "러시아",
+            "벨라루스",
+            "아르메니아"
+          ],
+          "title": "유라시아경제연합 공동 전력시장 개시 예고",
+          "bullets": [
+            {
+              "text": "이코노미스트.kg의 13일 보도에 따르면 키르기스스탄 등 유라시아경제연합(EAEU) 5개국 대표가 11일 역내 전력거래 준비 공동성명에 서명. 2027년 1월 1일 거래 개시 예정.",
+              "source": "Economist.kg",
+              "url": "https://economist.kg/enierghietika/2026/12/13/eaes-obshchiy-rynok-elektroenergii/"
+            },
+            {
+              "text": "초기에는 양자계약 거래와 국가 간 실제 송전량의 계획 대비 편차 정산부터 시행. 기간물 계약의 중앙집중 거래는 2029년 1월 1일 개시 예정."
+            }
+          ]
+        },
+        {
           "tag": "[키르기스스탄]",
           "countries": [
             "키르기스스탄"
           ],
-          "title": "EU 제재안에 금융기관 포함",
+          "title": "MBANK 주주, 일시 접속 장애 설명",
           "bullets": [
             {
-              "text": "이코노미스트가 12일 EU 회원국 대사들이 11일 합의한 대러 22차 제재안에 키르기스스탄 금융기관 1곳과의 거래 금지 및 별도 가상자산 부문 제재 조치 포함 보도.",
-              "source": "Economist.kg",
-              "url": "https://economist.kg/ekonomika/2026/12/12/es-sanktsii-kyrgyzstan-kriptosektor/"
+              "text": "키르기스스탄 MBANK 주주 오무르베크 바바노프가 13일 공개 영상에서 전날 약 30분간 발생한 앱 접속 장애의 원인을 시스템 업데이트로 설명.",
+              "source": "Kaktus.media",
+              "url": "https://kaktus.media/doc/558416_omyrbek_babanov_sdelal_obrashenie_na_fone_slyhov_ob_mbank.html"
             },
             {
-              "text": "회원국 대사 합의 단계로, 14일 EU 외교이사회에서 최종 승인 절차 예정. 해당 기관명, 최종 적용 범위와 발효일 미공개."
+              "text": "바바노프는 카드·송금·예금 등 서비스가 정상이라고 설명. MBANK의 EU 제재 포함 여부는 최종 문서 미확인."
+            }
+          ]
+        },
+        {
+          "tag": "[키르기스스탄·타지키스탄]",
+          "countries": [
+            "키르기스스탄",
+            "타지키스탄"
+          ],
+          "title": "중앙아 분산형 전력 제도 점검",
+          "bullets": [
+            {
+              "text": "호바르가 13일 유라시아개발은행(EDB)의 분산형 전력 브리프를 인용해 중앙아 전력 소비가 2030년까지 27% 늘어날 수 있다고 보도.",
+              "source": "Khovar",
+              "url": "https://khovar.tj/rus/2026/12/raspredelennaya-energetika-sposobna-dopolnit-krupnye-stantsii-i-razgruzit-seti-tsentralnoj-azii/"
+            },
+            {
+              "text": "키르기스스탄은 2026~2030년 소규모 발전 육성 프로그램 승인. 타지키스탄은 2026년 15kW 이하 자가발전 설비에 순계량 규정 도입."
+            }
+          ]
+        },
+        {
+          "tag": "[키르기스스탄]",
+          "countries": [
+            "키르기스스탄"
+          ],
+          "title": "2027년 가스 손실률 기준 인하",
+          "bullets": [
+            {
+              "text": "이코노미스트.kg의 13일 보도에 따르면 키르기스스탄 에너지부가 가스프롬 키르기스스탄의 2027년 천연가스 손실률 기준을 8.3%에서 8.1%로 인하. 12월 27일 발효 예정.",
+              "source": "Economist.kg",
+              "url": "https://economist.kg/enierghietika/2026/12/13/minenergo-utverdilo-normativ-poter-gaza-na-2027-god/"
+            },
+            {
+              "text": "계획 공급량이 5억 6,650만 m³에서 6억 4,760만 m³로 늘어 산정 손실량은 4,700만 m³에서 5,250만 m³로 증가. 손실률 기준은 소비자 가스요금 산정에 반영."
             }
           ]
         },
@@ -94,32 +92,15 @@ window.REPORT_DATA = {
             "타지키스탄",
             "말레이시아"
           ],
-          "title": "기업 협력문서 23건 서명",
+          "title": "에너지·수자원 협력 양해각서",
           "bullets": [
             {
-              "text": "아베스타가 12일 에모말리 라흐몬 타지키스탄 대통령 방말 기간 두 기업 포럼에서 15억 달러 초과 규모의 협력문서 23건 서명 보도.",
-              "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/12/12/tadzhikistan-i-malajziya-podpisali-dokumenty-na-summu-bolee-1-5-mlrd/"
+              "text": "[누락 보완·12.12] 타지키스탄 에너지·수자원부와 말레이시아 에너지전환·수자원개혁부가 11일 라흐몬 대통령 방말 계기 에너지·수자원 협력 양해각서(MOU)에 서명.",
+              "source": "Khovar",
+              "url": "https://khovar.tj/rus/2026/12/mezhdu-tadzhikistanom-i-malajziej-podpisan-memorandum-o-vzaimoponimanii-v-sferah-energetiki-i-vodnyh-resursov/"
             },
             {
-              "text": "무역·투자 포럼 12건(13억 달러), 디지털 비즈니스 포럼 11건(2억 2,000만 달러). 문서별 계약 구속력 및 자금 집행 여부 미확인."
-            }
-          ]
-        },
-        {
-          "tag": "[키르기스스탄]",
-          "countries": [
-            "키르기스스탄"
-          ],
-          "title": "겨울철 전력 절감 효과 점검",
-          "bullets": [
-            {
-              "text": "이코노미스트가 12일 아쿤베코프 키르기스스탄 부총리의 동절기 전력 수입 약정 이행과 소비 제한 효과 점검 지시 보도. 동절기 대책회의는 11일 개최.",
-              "source": "Economist.kg",
-              "url": "https://economist.kg/enierghietika/2026/12/12/pomogaiut-li-ogranicheniia-ekonomit-elektroenergiiu-kabmin-kr-poruchil-otsenit-ikh-effektivnost/"
-            },
-            {
-              "text": "에너지부 2026년 수급 전망은 수요 196억 kWh, 국내 발전 155억 kWh, 수입 41억 kWh. 투르크메니스탄·카자흐스탄·러시아·우즈베키스탄에서 조달할 계획으로, 국가별 실제 인도량 미확인."
+              "text": "수력발전 현대화, 태양광·풍력, 에너지저장, 수자원 통합관리 등이 협력 범위. 개별 사업, 투자약정 금액, 조달 일정 미발표."
             }
           ]
         }
@@ -130,40 +111,40 @@ window.REPORT_DATA = {
       "title": "③ 국제경제·전쟁",
       "items": [
         {
-          "tag": "[우크라이나·러시아·미국]",
+          "tag": "[러시아·우크라이나·키르기스스탄]",
           "countries": [
-            "우크라이나",
             "러시아",
-            "미국"
+            "우크라이나",
+            "키르기스스탄"
           ],
-          "title": "우크라이나 연말 휴전안 지지",
+          "title": "EU 대러 22차 제재 서면절차",
           "bullets": [
             {
-              "text": "AP가 12일 젤렌스키 우크라이나 대통령의 트럼프 미국 대통령 재초청과 연말 한시 휴전안 지지 보도. 트럼프 대통령은 11일 푸틴 러시아 대통령의 동의 발표.",
-              "source": "AP",
-              "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d"
+              "text": "칼라스 EU 외교안보 고위대표가 13일 EU·걸프협력회의 장관회의에서 다음 주 대러 제재 채택과 후속 제재 제안 방침을 발표.",
+              "source": "Interfax",
+              "url": "https://www.interfax.ru/world/1135335"
             },
             {
-              "text": "미국이 밝힌 휴전 기간은 12월 31일~1월 2일과 1월 6~8일, 포로 교환은 양측 각 1,702명. 12월 24~26일 추가 휴전은 협의 중이며 휴전·교환 이행 여부 미확인."
+              "text": "22차 제재안은 회원국 상주대표 합의 이후 서면 승인 절차 단계. 키르기스스탄 금융기관 관련 최종 명단과 적용일 미확인."
             }
           ]
         },
         {
-          "tag": "[미국·베트남·중국]",
+          "tag": "[미국·사우디아라비아·이란]",
           "countries": [
             "미국",
-            "베트남",
-            "중국"
+            "사우디아라비아",
+            "이란"
           ],
-          "title": "미·베트남 G20 통상협정 서명 예고",
+          "title": "사우디 대미 긴장완화 협의 예고",
           "bullets": [
             {
-              "text": "AP가 12일 백악관 설명을 인용해 마이애미 G20 정상회의 중 트럼프 미국 대통령의 대베트남 무역협정 서명과 시진핑 중국 국가주석과의 별도 회동 예정 보도.",
-              "source": "AP",
-              "url": "https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58"
+              "text": "악시오스가 13일 사우디 고위 당국자를 인용해 칼리드 빈 살만 국방장관이 마이애미에서 트럼프 미국 대통령을 만나 대이란 긴장 완화를 요청할 예정이라고 보도.",
+              "source": "Axios",
+              "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
             },
             {
-              "text": "미·베트남 협정 세부 조건 미공개. 2027년 1월 10일 만료 예정인 미·중 관세 휴전의 연장 기간 미발표."
+              "text": "사우디와 카타르 등 걸프국은 긴장 재고조 시 석유·가스 시설 피해 가능성을 우려. 회담 결과와 후속 조치 미확인."
             }
           ]
         }
@@ -179,33 +160,33 @@ window.REPORT_DATA = {
             "우즈베키스탄",
             "미국"
           ],
-          "title": "미·우즈베크 공동투자 승인",
+          "title": "미·우즈베크 원전·광물 협의",
           "bullets": [
             {
-              "text": "우즈데일리가 12일 미국 국제개발금융공사(DFC) 이사회의 미·우즈베키스탄 공동 투자지주회사 관련 1억 달러 지분투자 승인 보도. 이사회 승인일은 11일.",
+              "text": "우즈데일리가 13일 미 국무부를 인용해 미르지요예프 우즈베키스탄 대통령과 루비오 미 국무장관이 마이애미에서 민간 원자력, 운송, 핵심광물 채굴 협력 확대를 논의했다고 보도.",
               "source": "UzDaily.uz",
-              "url": "https://www.uzdaily.uz/en/uzbekistan-and-us-to-launch-central-asias-first-joint-investment-company/"
+              "url": "https://www.uzdaily.uz/en/mirziyoyev-and-rubio-discuss-energy-and-minerals-cooperation/"
             },
             {
-              "text": "중앙아시아 첫 DFC 공동 투자지주회사로 에너지·핵심광물·운송·물류 등이 투자 대상 분야. 개별 사업 선정 및 자금 집행 여부 미발표."
+              "text": "G20 정상회의에 앞선 면담 단계. 신규 사업명, 투자 규모, 계약 체결 여부 미발표."
             }
           ]
         },
         {
-          "tag": "[카자흐스탄·키르기스스탄]",
+          "tag": "[우즈베키스탄·독일]",
           "countries": [
-            "카자흐스탄",
-            "키르기스스탄"
+            "우즈베키스탄",
+            "독일"
           ],
-          "title": "악졸 국경검문소 통행 재개",
+          "title": "우즈베크·독일 항공운수권 확대",
           "bullets": [
             {
-              "text": "칵투스미디어가 12일 키르기스스탄 국경수비대 발표를 인용해 카자흐스탄 접경 악졸 도로검문소의 현지 17시 15분 통행 재개 보도.",
-              "source": "Kaktus.media",
-              "url": "https://kaktus.media/doc/558395_na_granice_s_kazahstanom_vozobnovili_raboty_kpp_ak_jol.html"
+              "text": "우즈데일리가 13일 우즈베키스탄 교통부를 인용해 우즈베키스탄과 독일이 항공 의정서에 서명하고 주간 운항 허용 횟수를 10회에서 56회로 확대했다고 보도.",
+              "source": "UzDaily.uz",
+              "url": "https://www.uzdaily.uz/en/uzbekistan-and-germany-raise-flight-quota-to-56-per-week/"
             },
             {
-              "text": "키르기스스탄 국경수비대에 따르면 일시 중단됐던 사람·차량 통행 정상화. 카자흐스탄 측 대응 검문소는 코르다이."
+              "text": "의정서는 서명 당일 발효. 양국 합산 여객 주 36회·화물 주 20회 허용. 지정 화물항공사의 신규 운항 일정 미발표."
             }
           ]
         }
@@ -216,15 +197,14 @@ window.REPORT_DATA = {
       "title": "⑤ 오늘 확인할 것",
       "items": [
         {
-          "tag": "[한국·키르기스스탄]",
+          "tag": "[키르기스스탄]",
           "countries": [
-            "한국",
             "키르기스스탄"
           ],
-          "title": "농산물 물류센터 발주 일정",
+          "title": "공동 전력시장 거래 조건",
           "bullets": [
             {
-              "text": "KOICA 지원 남부 농촌개발 2단계의 물류센터 입지와 발주 일정 공개 여부 확인 필요."
+              "text": "유라시아경제위원회의 역내 전력거래 참가자, 국가 간 송전용량 배정 기준, 키르기스스탄 초기 양자계약 공개 여부 확인 필요."
             }
           ]
         },
@@ -233,10 +213,10 @@ window.REPORT_DATA = {
           "countries": [
             "키르기스스탄"
           ],
-          "title": "EU 제재 대상과 발효일",
+          "title": "EU 제재 최종 명단",
           "bullets": [
             {
-              "text": "EU 이사회의 22차 제재안 최종 채택 여부와 키르기스스탄 대상 금융기관명·거래 제한 발효일 공개 여부 확인 필요."
+              "text": "EU 관보의 22차 제재 최종 명단, 키르기스스탄 금융기관 적용 여부와 결제 제한 발효일 확인 필요."
             }
           ]
         },
@@ -246,10 +226,10 @@ window.REPORT_DATA = {
             "타지키스탄",
             "말레이시아"
           ],
-          "title": "협력문서별 사업 조건",
+          "title": "에너지 협력 후속 사업",
           "bullets": [
             {
-              "text": "양국 기업 포럼에서 서명한 23건의 사업별 금액, 계약 구속력 및 투자금 집행 일정 공개 여부 확인 필요."
+              "text": "양국 에너지 담당 부처의 수력 현대화 우선사업, 재원 및 조달 계획 공개 여부 확인 필요."
             }
           ]
         }
@@ -257,7 +237,7 @@ window.REPORT_DATA = {
     }
   ],
   "notes": [
-    "KOTRA 경제외교활용포털의 타지키스탄 행사 안내 원문은 접속 오류로 게시 시각 미확인.",
-    "키르기스스탄 대통령실 사이트는 접근 제한, 내각 동절기 대책 원문은 접속 오류."
+    "① 한국 관련 외교·협력 신규 발표 시간 내 확인 못함. 양국 주재 한국대사 및 주한 양국 대사 인사 신규 발표 미확인.",
+    "타지키스탄 대통령실 기사 목록과 일부 현지 매체 접속 오류. CASA-1000 파키스탄 수정 사업비 보도는 열람 가능한 원문의 최초 게시 시각 확인 못함."
   ]
 };
