@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T08:28:23+09:00",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T08:22:00+09:00",
   "coverage": "최근 24시간 발표 중심",
-  "headline": "키르기스스탄, KOICA 지원 공용 전기차 130대 중 25대 인수…충전기 134기 공급 계획",
+  "headline": "KOTRA·주키르기스 한국대사관, 비슈케크서 한국 기업 투자 확대 논의…주한 타지크 대사는 충북지사와 협력 협의",
   "sections": [
     {
       "id": "korea",
@@ -14,39 +14,18 @@
             "한국",
             "키르기스스탄"
           ],
-          "title": "KOICA 지원 공용 전기차 25대 인수",
+          "title": "KOTRA·대사관, 비슈케크 투자 조찬 간담회",
           "bullets": [
             {
-              "text": "키르기스스탄 경제상업부가 12월 15일 한국국제협력단(KOICA) 무상원조 사업의 일환으로 정부기관 대상 공용 전기차 전달식 개최.",
-              "source": "Kabar",
-              "url": "https://ru.kabar.kg/news/v-kyrgyzstane-gosorgany-nachali-obespechivat-elektromobilyami/"
+              "text": "국제비즈니스협의회(IBC)·KOTRA·주키르기스스탄 한국대사관, 비슈케크에서 비즈니스 조찬 간담회 공동 개최. 무역·투자 확대와 합작기업 설립 논의.",
+              "source": "Open.kg",
+              "url": "https://open.kg/en/news/economy/147686-korejskij-biznes-zainteresovan-v-dolgosrochnyh-investicijah-v-kyrgyzstan.html"
             },
             {
-              "text": "키르기스스탄의 누적 인수 물량은 2월 12일 10대와 11월 12일 15대를 합한 25대."
+              "text": "주키르기스스탄 한국대사(Kim Kwang-jae, 현지 표기), 예측 가능한 사업환경·투자 세제혜택·대체적 분쟁해결 제도 필요성 언급. KOTRA 비슈케크 무역관장(Park Tae-hee) 참석. 한국 측 관심 분야는 교육·관광·농업·디지털."
             },
             {
-              "text": "잠정 사업비는 1,100만 달러. 정부기관과 키르기스 우정공사에 전기차 총 130대와 충전기 134기 공급 계획. 충전기 설치 실적 미확인."
-            }
-          ]
-        },
-        {
-          "tag": "[한국·키르기스스탄]",
-          "countries": [
-            "한국",
-            "키르기스스탄"
-          ],
-          "title": "업루트와이, 소수력 국제감축 본계약",
-          "bullets": [
-            {
-              "text": "업루트와이와 현지 발전사 소쿨룩 GES-3가 12월 9일 비슈케크에서 기존 소수력 발전소를 활용한 온실가스 국제감축사업 본계약 체결. 감축실적 발행과 수익 배분에 관한 양사 권리·의무 확정.",
-              "source": "월요신문",
-              "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322153"
-            },
-            {
-              "text": "한국에너지공단 지원 타당성조사 기간은 2026년 11월 11일~2027년 5월 10일. 키르기스스탄 정부의 국제감축 승인과 실적 발행은 미확인."
-            },
-            {
-              "text": "양사는 12월 11일 신규 소수력 발전소 공동개발 양해각서 체결. 10MW급 신설 계획의 투자액과 착공일 미발표."
+              "text": "KOTRA 인용 2021~2025년 양국 교역 9.2배 증가, 2025년 키르기스의 대한 수입 중 자동차 약 77%. 서명 문서·투자 금액 미발표. 행사 개최일 미기재."
             }
           ]
         },
@@ -56,36 +35,38 @@
             "한국",
             "타지키스탄"
           ],
-          "title": "주한 대사, 청주폴리텍과 직업교육 협의",
+          "title": "주한 타지크 대사, 충북지사와 협력 논의",
           "bullets": [
             {
-              "text": "키롬 살로히딘 암리딘조다 주한 타지키스탄 대사가 12월 14일 한국폴리텍대학 청주캠퍼스를 방문해 최경천 학장과 직업교육 교류 방안 논의.",
-              "source": "경충일보",
-              "url": "https://www.kcilbo.com/articles/2026121597200"
+              "text": "살로히딘 키롬 주한 타지키스탄 대사, 12월 14일 충청북도 실무 방문 중 충북지사와 통상·투자·산업·농업·교육 협력 논의(타지키스탄 외교부 발표 인용).",
+              "source": "Avesta.tj",
+              "url": "https://avesta.tj/2026/12/16/tadzhikistan-i-respublika-koreya-obsudili-rasshirenie-sotrudnichestva/"
             },
             {
-              "text": "반도체 후공정 검사와 로봇 물류 이송 실습시설 시찰. 공동 교육과정 개설 여부와 연수 인원 미발표."
+              "text": "타지키스탄 국민 계절근로 참여 확대, 공동사업, 지역 간 교류도 의제. 서명 문서·금액 미발표, 협의 단계.",
+              "source": "Trend News Agency",
+              "url": "https://www.trend.az/casia/tajikistan/4258471.html"
             },
             {
-              "text": "대사 인사: 키르기스스탄·타지키스탄 주재 한국대사와 양국 주한 대사의 임명·부임·신임장 제정·이임 관련 신규 발표 미확인."
+              "text": "대사 인사: 주키르기스스탄·주타지키스탄 한국대사 및 주한 양국 대사 임명·부임·신임장·이임 관련 신규 발표 미확인."
             }
           ]
         },
         {
-          "tag": "[한국·키르기스스탄]",
+          "tag": "[한국·타지키스탄]",
           "countries": [
             "한국",
-            "키르기스스탄"
+            "타지키스탄"
           ],
-          "title": "서울시, 비슈케크 서울체력장 개관",
+          "title": "KOICA CIAT 연수 성과 공유 세미나",
           "bullets": [
             {
-              "text": "서울시는 12월 10일 비슈케크 유소년 스포츠 경기학교에 85㎡ 규모의 서울체력장을 개관했다고 15일 발표.",
-              "source": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261215052000004"
+              "text": "KOICA 타지키스탄 사무소, 12월 10일 두샨베에서 CIAT(공무원 역량강화 연수) 수료 공무원 대상 세미나 개최.",
+              "source": "Asia-Plus",
+              "url": "https://asiaplus.news/en/2026/12/16/from-training-to-practice-tajik-civil-servants-discuss-applying-advanced-experience-gained-in-south-korea/"
             },
             {
-              "text": "서울시는 공적개발원조 사업으로 체력측정 장비와 예약·결과관리 시스템, 인력 교육 지원. 비슈케크시는 자체 예산과 인력으로 운영·관리 담당."
+              "text": "토지관리·측지위원회, 대통령 직속 혁신·디지털기술청, 비상사태위원회, 국립은행, 공공조달청이 전자정부·재난관리 ICT·녹색금융·전자조달 적용 방안 발표. 예산·후속 사업 미발표."
             }
           ]
         }
@@ -96,62 +77,73 @@
       "title": "② 타지키스탄·키르기스스탄",
       "items": [
         {
+          "tag": "[키르기스스탄·카자흐스탄]",
+          "countries": [
+            "키르기스스탄",
+            "카자흐스탄"
+          ],
+          "title": "키르기스 국립은행, 옵티마은행 97.14% 인수",
+          "bullets": [
+            {
+              "text": "키르기스 국립은행, 카자흐스탄 알라타우시티은행(Alatau City Bank)으로부터 시스템적 중요은행인 옵티마은행 지분 97.14% 인수 발표.",
+              "source": "24.kg",
+              "url": "https://24.kg/en/article/national-bank-acquires-controlling-stake-in-optima-bank"
+            },
+            {
+              "text": "매각 사유는 United Group Alatau의 국제 투자전략. 거래 금액 미공개. 국립은행은 은행 재무 문제와 무관하며 예금자 보호·영업 연속성 목적이라고 설명."
+            }
+          ]
+        },
+        {
+          "tag": "[키르기스스탄·러시아]",
+          "countries": [
+            "키르기스스탄",
+            "러시아"
+          ],
+          "title": "이식쿨주 300MW 태양광 발전소 개소",
+          "bullets": [
+            {
+              "text": "이식쿨주 토루아이기르에서 300MW 'Bishkek Solar' 태양광 발전소 개소식 개최. 다니야르 아만겔디예프 내각 제1부의장과 알렉세이 오베르추크 러시아 부총리 참석.",
+              "source": "Trend News Agency",
+              "url": "https://www.trend.az/casia/kyrgyzstan/4258564.html"
+            },
+            {
+              "text": "양국 개발기관 참여로만 보도, 투자자·사업비·단계별 계획 미기재."
+            }
+          ]
+        },
+        {
           "tag": "[키르기스스탄]",
           "countries": [
             "키르기스스탄"
           ],
-          "title": "알루미늄 스크랩 반출 6개월 금지",
+          "title": "비슈케크 버스 구매, ADB·EBRD 차관 협상",
           "bullets": [
             {
-              "text": "키르기스스탄 내각이 알루미늄 폐기물과 스크랩의 국외 반출을 6개월간 금지하기로 결정했다고 현지 매체 24.kg가 12월 15일 보도.",
+              "text": "아이벡 주누샬리예프 비슈케크 시장, 의회 답변에서 ADB·EBRD가 대중교통 버스 구매용 저금리 차관을 제안했다고 언급.",
               "source": "24.kg",
-              "url": "https://24.kg/article/kyrgyzstan-na-shest-mesyacev-zapretit-vyvoz-alyuminievogo-loma"
+              "url": "https://24.kg/en/article/adb-and-ebrd-offer-loans-to-bishkek-for-public-transport-procurement"
             },
             {
-              "text": "대상은 유라시아경제연합(EAEU) 품목분류 코드 7602 00에 해당하는 물품. 세관의 통과운송 절차에 따라 키르기스스탄을 경유하는 화물은 제외."
+              "text": "차관 재원으로 버스 구매에 30억~40억 솜 배정 가능, 무상(그랜트) 요소 없음. 현재 협상 단계로 승인·서명 미확인. 시 예산으로 5억 솜 규모 버스 별도 구매."
             }
           ]
         },
         {
-          "tag": "[타지키스탄]",
-          "countries": [
-            "타지키스탄"
-          ],
-          "title": "하원, ADB 교통사업 준비자금 협정 비준",
-          "bullets": [
-            {
-              "text": "타지키스탄 의회는 12월 15일 하원이 아시아개발은행(ADB)과의 교통사업 준비자금 협정을 비준했다고 발표.",
-              "source": "Interfax",
-              "url": "https://www.interfax.ru/world/1135632"
-            },
-            {
-              "text": "지원 한도는 2,000만 달러로 양허성 차관 1,500만 달러와 무상지원 500만 달러로 구성. 용도는 타당성조사·설계·환경사회영향평가 등 사업 준비."
-            },
-            {
-              "text": "우선 준비 대상은 두샨베 소모니 대로 약 7km 구간에 버스전용차로와 전기버스를 도입하는 시범사업. 전기버스 구매 입찰과 공사 발주 여부 미확인."
-            }
-          ]
-        },
-        {
-          "tag": "[타지키스탄·중국]",
+          "tag": "[타지키스탄·오만]",
           "countries": [
             "타지키스탄",
-            "중국"
+            "오만"
           ],
-          "title": "중국 기업과 250MW급 태양광 2건 협의",
+          "title": "투자위원회, 오만 투자 대표단과 협의",
           "bullets": [
             {
-              "text": "타지키스탄 재무장관과 에너지·수자원장관이 12월 15일 베이징에서 중국 다탕해외투자와 하틀론주 야반 지역의 250MW 태양광발전소 건설 방안 협의.",
+              "text": "술톤 라히모조다 타지키스탄 국가투자·국유재산관리위원장, 12월 15일 오만 투자기관·기업 대표단 접견. 에너지·산업·농업가공·관광·물류 분야 오만 투자 유치 논의.",
               "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/12/15/v-yavanskom-rajone-planiruyut-postroit-solnechnuyu-elektrostantsiyu-moshhnostyu-250-mvt/"
+              "url": "https://avesta.tj/2026/12/16/tadzhikistan-i-oman-obsudili-investitsionnoe-sotrudnichestvo/"
             },
             {
-              "text": "두 장관은 12월 14일 중국 에너지해외투자(CEECOIC)와 이스타라브샨의 250MW 태양광발전소 및 에너지저장장치 사업에 필요한 재원 조달 방안과 사업 문서 작성 절차 논의.",
-              "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/12/15/v-istaravshane-planiruyut-postroit-solnechnuyu-elektrostantsiyu-moshhnostyu-250-mvt/"
-            },
-            {
-              "text": "두 사업 모두 투자액과 금융약정 체결 여부, 착공일 미확인."
+              "text": "구체적 투자 제안 교환 의사 표명 수준. 서명 문서·금액·특정 펀드명 미발표."
             }
           ]
         }
@@ -162,38 +154,37 @@
       "title": "③ 국제경제·전쟁",
       "items": [
         {
-          "tag": "[러시아·키르기스스탄]",
+          "tag": "[이란]",
           "countries": [
-            "러시아",
-            "키르기스스탄"
+            "이란"
           ],
-          "title": "EU, 키르기스 가상자산 플랫폼 거래금지 추진",
+          "title": "호르무즈 해협서 유조선 기뢰 피격·화재",
           "bullets": [
             {
-              "text": "RFE/RL은 12월 15일 EU 외교장관들이 전날 합의한 대러 제재안의 가상자산 거래 제한 범위를 보도.",
-              "source": "RFE/RL",
-              "url": "https://www.rferl.org/a/wider-europe-briefing-jozwiak-russia-sanctions-crime/33919732.html"
+              "text": "이란 해군, 호르무즈 해협 동부에서 유조선 1척이 제한구역 진입 후 기뢰에 부딪혀 화재·운항 불능 상태가 됐다고 발표.",
+              "source": "Trend News Agency",
+              "url": "https://www.trend.az/iran/4258596.html"
             },
             {
-              "text": "EU 시민과 기업이 키르기스스탄에 설립된 모든 가상자산 플랫폼·서비스 제공업체와 거래하는 것을 금지하는 내용. 정치적 합의 단계로 최종 법령 채택 여부와 발효일 미확인."
+              "text": "선박명·선적·선원 피해 미공개, 이란 측 일방 발표로 독립 확인 미확인. 12월 들어 유사 피격 발표 반복."
             }
           ]
         },
         {
-          "tag": "[미국·영국]",
+          "tag": "[미국·중국]",
           "countries": [
             "미국",
-            "영국"
+            "중국"
           ],
-          "title": "브렌트유·WTI 선물 4개월 만에 최저",
+          "title": "미·중 정상, 마이애미서 반도체 협력 논의",
           "bullets": [
             {
-              "text": "12월 15일 런던 ICE에서 브렌트유 2027년 2월물은 1.89% 내린 배럴당 83.17달러로 마감. 뉴욕상업거래소에서 서부텍사스산원유(WTI) 1월물은 1.86% 내린 배럴당 76.08달러로 마감.",
-              "source": "DTN",
-              "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/15/oil-futures-settle-4-month-low-glut"
+              "text": "시진핑 주석, G20 계기 마이애미에서 트럼프 대통령 주최 만찬 참석·양자 협력 논의. 트럼프 대통령, 대중 반도체 수출 확대 용의와 반도체 제조 협력 합의 언급.",
+              "source": "Avesta.tj",
+              "url": "https://avesta.tj/2026/12/16/si-tszinpin-i-donald-tramp-obsudili-perspektivy-dvustoronnego-sotrudnichestva-v-majami/"
             },
             {
-              "text": "두 유종 모두 8월 초 이후 최저 종가 기록. DTN은 미국의 원유 재고 증가 전망과 2027년 세계 원유 공급 과잉 우려를 하락 배경으로 지목."
+              "text": "대만 정책 불변 언급, 일본·한반도 정세 의견 교환. 관세·희토류 언급 및 합의 세부·수치 미발표."
             }
           ]
         }
@@ -204,24 +195,21 @@
       "title": "④ 인근국",
       "items": [
         {
-          "tag": "[중국·키르기스스탄·타지키스탄·카자흐스탄·투르크메니스탄·우즈베키스탄]",
+          "tag": "[우즈베키스탄]",
           "countries": [
-            "중국",
-            "키르기스스탄",
-            "타지키스탄",
-            "카자흐스탄",
-            "투르크메니스탄",
             "우즈베키스탄"
           ],
-          "title": "중국·중앙아 5개국, 무역절차 간소화 논의",
+          "title": "우즈베크 중앙은행, 기준금리 14% 동결",
           "bullets": [
             {
-              "text": "중국과 중앙아시아 5개국 대표단이 12월 15일 난징에서 열린 무역협력 플랫폼 개소식에서 무역 절차 간소화와 지역 간 협력 확대 방안 논의.",
-              "source": "UzA",
-              "url": "https://www.uza.uz/ru/posts/ekonomicheskaya-vzaimosvyazannost-kitaya-i-stran-centralnoy-azii-vyxodit-na-novyy-uroven_959654"
+              "text": "우즈베키스탄 중앙은행, 12월 16일 이사회에서 기준금리 연 14% 동결 결정.",
+              "source": "Trend News Agency",
+              "url": "https://www.trend.az/casia/uzbekistan/4258487.html"
             },
             {
-              "text": "중국 상무부 집계에 따르면 중앙아시아 무역기업·기관 71곳이 플랫폼에 참여하고 기업 1,000곳 이상이 이를 통해 거래. 구체적인 절차 변경안과 시행일 미발표."
+              "text": "11월 연간 물가상승률 7%(전월 대비 0.5%p 상승, 규제가격 인상 영향), 2026년 성장률 약 8% 전망, 2027년 5% 목표 근접 계획. 다음 회의 2027년 2월 17일.",
+              "source": "우즈베키스탄 중앙은행",
+              "url": "https://www.cbu.uz/en/monetary-policy/publications/press-releases/5204275/"
             }
           ]
         }
@@ -232,39 +220,39 @@
       "title": "⑤ 오늘 확인할 것",
       "items": [
         {
-          "tag": "",
+          "tag": "[EU·키르기스스탄]",
+          "countries": [
+            "키르기스스탄"
+          ],
+          "title": "EU 22차 제재 최종 채택 여부",
+          "bullets": [
+            {
+              "text": "EU 22차 대러 제재 패키지의 서면절차 완료·관보 게재 여부와 키르기스 등록 가상자산사업자 거래금지 최종 범위 확인 필요."
+            }
+          ]
+        },
+        {
+          "tag": "[키르기스스탄]",
+          "countries": [
+            "키르기스스탄"
+          ],
+          "title": "비슈케크 버스 차관 규모·일정",
+          "bullets": [
+            {
+              "text": "ADB·EBRD 측 비슈케크 대중교통 차관 공식 사업 등재·승인 일정 및 차관 금액 공개 여부 확인 필요."
+            }
+          ]
+        },
+        {
+          "tag": "[한국·타지키스탄]",
           "countries": [
             "한국",
-            "키르기스스탄"
-          ],
-          "title": "",
-          "bullets": [
-            {
-              "text": "키르기스스탄 경제상업부와 KOICA의 후속 전기차 인도 일정, 충전기 설치 장소와 가동 수량 공개 여부 확인 필요."
-            }
-          ]
-        },
-        {
-          "tag": "",
-          "countries": [
-            "키르기스스탄"
-          ],
-          "title": "",
-          "bullets": [
-            {
-              "text": "키르기스스탄 관보에서 알루미늄 스크랩 반출 금지에 관한 내각 결정 제818호의 공포일과 반출 제한 개시일 확인 필요."
-            }
-          ]
-        },
-        {
-          "tag": "",
-          "countries": [
             "타지키스탄"
           ],
-          "title": "",
+          "title": "충북–타지크 계절근로 협력 후속",
           "bullets": [
             {
-              "text": "ADB와 타지키스탄 정부의 두샨베 대중교통 사업 설계 용역 발주 일정과 입찰 참가 요건 공개 여부 확인 필요."
+              "text": "충청북도 측 공식 발표 여부와 타지키스탄 계절근로자 도입 관련 협약 추진 여부 확인 필요."
             }
           ]
         }
@@ -272,7 +260,11 @@
     }
   ],
   "notes": [
-    "키르기스스탄 알루미늄 스크랩 반출 금지 시점에 관한 24.kg와 Economist.kg의 보도가 달라 적용일 미기재.",
-    "코스인코리아닷컴의 디엠코스메틱스·타지키스탄 수출청 협력 보도는 원문 접속 오류로 제외."
+    "국내 언론 후보(미디어펜 '타지키스탄 도로 감리 韓기업 4곳 경쟁', 장업신문 '디엠코스메틱스–주한 타지키스탄 수출청 K-COLOR')는 원문 URL 미확인으로 제외.",
+    "open.kg '키르기스–한국 공예 협력' 기사 원문 미확인. '정부기관 전기차 130대(KOICA 지원)' 기사는 전일 보고서(전기차 25대 인수)와 동일 사안으로 제외.",
+    "충북지사 성명은 현지 매체 표기가 엇갈려(Avesta 'Син Ён Хан', Trend 'Shin Yong-han') 본문에 미기재.",
+    "Khovar 영문 사이트 404, Kabar 영문 사이트 410 오류로 확인 못함. 현지 한국대사관 홈페이지는 규칙에 따라 열지 않음.",
+    "③ 국제 항목은 Reuters 원문 미확인으로 Trend·Avesta 보도 기준. 러시아–우크라이나 관련 12.16 신규 보도는 시간 내 확인 못함.",
+    "키르기스 의회 2027년 예산안 2·3독회 통과(12.16, AKIpress)는 유료 기사로 수치 미확인해 제외."
   ]
 }
