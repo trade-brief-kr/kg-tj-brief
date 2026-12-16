@@ -22,7 +22,9 @@ assets/style.css, assets/app.js
 data/report.json      최신 브리핑 (+ report.js)
 data/archive/         날짜별 보관본 YYYY-MM-DD.json/.js, index.json/.js
 feed.xml              RSS
-tools/research_prompt.md     조사 규칙 (Codex 프롬프트에 그대로 포함)
+tools/research_prompt.md     조사 규칙 (조사 프롬프트에 그대로 포함)
+tools/run_research.sh        일일 조사 통합 러너
+tools/run_claude_research.sh 회사 계정 Claude 조사 러너
 tools/run_codex_research.sh  Codex CLI 조사 러너
 tools/verify_report.py       후처리 검증 (날짜·스키마·기간·utm 제거)
 tools/build_report_js.py     스키마 검증 + report.js
@@ -55,5 +57,5 @@ tools/profile/               국가 약황 원본(profile.html, refs.py, build_p
 URL에 utm_source 금지, ①~④ 합계 1건 이상.
 
 ## 일일 절차
-`tools/DAILY_UPDATE.md` 참고: `git pull` → `bash tools/run_codex_research.sh` → `python3 tools/publish_daily.py` → commit/push → 라이브 확인.
-조사는 Codex CLI(ChatGPT 로그인, `codex --search exec`)가 하고, 운영 에이전트는 직접 웹 조사하지 않는다.
+`tools/DAILY_UPDATE.md` 참고: `git pull` → `bash tools/run_research.sh` → `python3 tools/publish_daily.py` → commit/push → 라이브 확인.
+회사 계정 Claude(`claude-work`)가 먼저 조사하고, 실행 실패나 사용량 한도 도달 시 자동으로 Codex가 대신한다. 운영 에이전트는 직접 웹 조사하지 않는다.
