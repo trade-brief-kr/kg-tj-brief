@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+export PATH="$HOME/.local/bin:$PATH"
+# 백그라운드 하위 에이전트의 기본 10분 대기 제한을 해제하고 러너의 타임아웃을 따른다.
+export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS="${CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS:-0}"
 # 키르기스·타지키스탄 브리프 일일 조사 러너: 회사 계정 Claude(claude-work, 웹검색)로 오늘자 report.json을 작성하고 검증한다.
 # 에이전트는 직접 웹 조사하지 않고 이 스크립트만 실행한다. 게시는 하지 않는다.
 #
