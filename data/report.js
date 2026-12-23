@@ -1,8 +1,8 @@
 window.REPORT_DATA = {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T08:19:00+09:00",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T08:40:00+09:00",
   "coverage": "최근 24시간 발표 중심",
-  "headline": "키르기스스탄–미 TCEF, 5억 달러 이상 공동투자펀드 협정 2027년 초 서명 추진(미서명·소식통 보도)",
+  "headline": "키르기스, 2027년 전기차 무관세 수입쿼터 미배정·15% 관세 적용 확인; 타지키스탄 부가세 13%로 인하",
   "sections": [
     {
       "id": "korea",
@@ -14,45 +14,68 @@ window.REPORT_DATA = {
       "title": "② 타지키스탄·키르기스스탄",
       "items": [
         {
-          "tag": "[키르기스스탄·미국]",
+          "tag": "[키르기스스탄·EAEU]",
           "countries": [
             "키르기스스탄",
-            "미국"
+            "러시아"
           ],
-          "title": "미 TCEF와 5억 달러 공동투자펀드 추진",
+          "title": "2027년 전기차 무관세 쿼터 미배정",
           "bullets": [
             {
-              "text": "키르기스 경제상업부와 미국 트랜스카스피안기업펀드(TCEF)의 공동투자펀드 설립 협정 준비 보도(12.22). 워싱턴에서 바이살로프 주미 대사와 소콜로프 TCEF 이사장 협의.",
+              "text": "키르기스 내각, 2027년 전기차 무관세 수입쿼터 미배정 확인(24.kg 보도). 12.22 상트페테르부르크 최고유라시아경제위원회 회의 직후 발표.",
               "source": "24.kg",
-              "url": "https://24.kg/en/article/dollar500-million-for-mining-and-energy-projects-kyrgyzstan-and-us-prepare-agreement"
+              "url": "https://24.kg/en/article/kyrgyzstan-to-receive-no-electric-vehicle-import-quota-in-2027"
             },
             {
-              "text": "최소 5억 달러 유치 목표, 국제교통회랑·에너지·디지털 인프라·중공업·핵심광물 채굴·가공 분야. 국가투자펀드·국가개발은행·민간투자자 참여 예정."
+              "text": "2027년부터 제3국산 전기차에 관세가격 기준 15% 관세 적용(1만 달러 차량 기준 1,500달러). 2027년 쿼터 관련 EAEU 공식 결정문은 미공개."
             },
             {
-              "text": "서명은 2027년 초 예정으로 현재 협의 단계(미서명). 24.kg 자체 소식통 인용, 정부 공식 발표·미 정부기관(DFC 등) 관여 여부 미확인."
+              "text": "같은 회의에서 문서 14건 서명: 파키스탄과 FTA 협상 개시, 미얀마·니카라과 옵서버 지위, EAEU 공동 가스·석유시장 관련 결정, 2027년 EAEU 기관 의장국 키르기스스탄 등.",
+              "source": "24.kg",
+              "url": "https://24.kg/en/article/several-documents-signed-following-supreme-eurasian-economic-council-meeting"
             }
           ]
         },
         {
           "tag": "[키르기스스탄]",
           "countries": [
+            "키르기스스탄",
+            "투르크메니스탄",
+            "러시아",
+            "우즈베키스탄",
+            "카자흐스탄"
+          ],
+          "title": "전력 수입 송전 경유 차질",
+          "bullets": [
+            {
+              "text": "마마탈리예프 의회 의장, 투르크메니스탄·러시아산 수입전력이 우즈베키스탄·카자흐스탄 경유 송전 문제로 전량 수전 불가 상태라고 의회 보고.",
+              "source": "24.kg",
+              "url": "https://24.kg/en/article/speaker-of-parliament-explains-difficulties-with-electricity-supplies"
+            },
+            {
+              "text": "카라-케체 발전소 건설 추진 언급, 에너지기업 대출채무 1,370억 솜 전액 상환 주장. 수입 물량·가격·신규 대책은 미발표."
+            },
+            {
+              "text": "같은 날 의회, EBRD 2,300만 유로 오시 전기버스(전기 대중교통) 사업 차관·무상원조 협정 비준안 1독 통과. 최종 비준·버스 대수 미확인.",
+              "source": "AKIpress",
+              "url": "https://akipress.com/news:938205/"
+            }
+          ]
+        },
+        {
+          "tag": "[키르기스스탄·EDB]",
+          "countries": [
             "키르기스스탄"
           ],
-          "title": "전력 수급 압박·소수력 50기 추가 건설",
+          "title": "EDB, 2027년 성장률 8.6% 전망",
           "bullets": [
             {
-              "text": "카시말리예프 내각의장, 에너지의 날 메시지에서 전력 수요 급증·수자원 감소 언급하며 \"1kWh라도 절약\" 촉구(12.22).",
+              "text": "유라시아개발은행(EDB), 키르기스스탄 2027년 GDP 성장률 8.6% 전망 발표.",
               "source": "24.kg",
-              "url": "https://24.kg/en/article/kyrgyzstans-cabinet-chairman-urges-people-to-save-every-kilowatt-hour"
+              "url": "https://24.kg/en/article/edb-kyrgyzstans-gdp-growth-to-exceed-8-percent-in-2027"
             },
             {
-              "text": "소수력 57기(약 249MW) 운영, 약 50기 추가 건설 중·2030년까지 완공 계획(사디라쿠노프 에너지부 차관, 의회 위원회 12.22). 2026년 태양광 4기 475MW 가동, 캄바라타-1(1,880MW) 건설 진행.",
-              "source": "AKIpress",
-              "url": "https://akipress.com/news:938050:About_50_more_small_HPPs_to_be_built_in_Kyrgyzstan_-_Ministry_of_Energy/"
-            },
-            {
-              "text": "12월 초부터 피크시간 가구 전력한도 5kW→3kW 하향 시행 중. 순환 단전 결정·전력 수입 물량·투자 재원은 미발표."
+              "text": "2027년 물가 9.2%, 기준금리 12% 2028년 1분기 말까지 유지, 연평균 환율 달러당 88솜 전망. 국제금융기구 전망치로 정부 목표와 구분 필요."
             }
           ]
         },
@@ -61,37 +84,61 @@ window.REPORT_DATA = {
           "countries": [
             "타지키스탄"
           ],
-          "title": "1~11월 대외교역 38.4% 증가·적자 75억 달러",
+          "title": "부가세 14%→13% 인하 시행",
           "bullets": [
             {
-              "text": "2026년 1~11월 타지키스탄 대외교역액 133억8천만 달러, 전년 동기 대비 38.4% 증가 보도(12.22).",
+              "text": "타지키스탄 표준 부가가치세율, 1월 1일부터 14%에서 13%로 인하 보도(조세법상 단계적 인하의 마지막 단계).",
               "source": "Asia-Plus",
-              "url": "https://asiaplus.news/en/2026/12/22/tajikistans-foreign-trade-grows-38-4-with-negative-balance-reaching-7-5-billion/"
+              "url": "https://asiaplus.news/en/2026/12/23/vat-in-tajikistan-to-drop-from-january-1-standard-rate-cut-from-14-to-13/"
             },
             {
-              "text": "수입 104억4천만 달러, 수출 30억 달러 미만, 무역적자 75억 달러. 국가별 교역 상대국(한국 포함 여부) 공개 본문 미확인."
+              "text": "18%에서 13%까지 단계 인하 완료 구조. 업종별 세율·면세 세부는 유료 본문으로 미확인."
             },
             {
-              "text": "같은 기간 고정자본투자 362억 소모니, 실질 41% 증가, 외국인 소유 투자 비중 하락(구체 비율 유료 본문, 미확인).",
-              "source": "Asia-Plus",
-              "url": "https://asiaplus.news/en/2026/12/22/investments-in-tajikistan-grow-41-but-foreign-share-declines/"
+              "text": "같은 날 상원(마즐리시 밀리) 회기에서 조세법·관세법 개정안 등 59개 안건 처리. 개정 세부 내용은 미발표.",
+              "source": "Khovar",
+              "url": "https://khovar.tj/rus/2026/12/sostoyalas-vosmaya-sessiya-madzhlisi-milli-madzhlisi-oli-respubliki-tadzhikistan-sedmogo-sozyva/"
             }
           ]
         },
         {
-          "tag": "[타지키스탄]",
+          "tag": "[타지키스탄·ADB]",
           "countries": [
             "타지키스탄"
           ],
-          "title": "파산은행 자산으로 국내 국채 상환",
+          "title": "ADB 연료가격 대응 무상원조 800만 달러",
           "bullets": [
             {
-              "text": "파산한 아그로인베스트방크·토지크소디로트방크의 자산 매각·임대 수입을 2027년 국내 공공부채 상환에 활용 계획 보도(12.22).",
+              "text": "ADB, 중동 분쟁발 연료가격 상승 대응으로 타지키스탄에 800만 달러 지원 발표(ADB 타지키스탄 상주사무소 보도자료 인용).",
               "source": "Asia-Plus",
-              "url": "https://asiaplus.news/en/2026/12/22/assets-of-two-banks-to-help-service-tajikistans-public-debt/"
+              "url": "https://asiaplus.news/en/2026/12/23/adb-provides-8-million-for-tajikistan-as-middle-east-conflict-drives-up-fuel-prices/"
             },
             {
-              "text": "예상 수입 4억9,570만 소모니(약 5,300만 달러), 2027년 국내부채 상환비용의 4분의 3 이상 충당 전망. 결정 주체·법적 근거(정부령 여부)는 미확인."
+              "text": "기존 990만 달러 ADF 무상원조(보건·재해용)의 적용범위를 에너지·식량 비상으로 확대해 활용하는 방식. 별도 이사회 승인·서명일 미발표."
+            },
+            {
+              "text": "정부의 석유제품 부가세 인하·수입관세 유예에 따른 세수 감소 보전, 사회급여·임금 지급 유지 목적."
+            }
+          ]
+        },
+        {
+          "tag": "[타지키스탄·말레이시아]",
+          "countries": [
+            "타지키스탄",
+            "말레이시아"
+          ],
+          "title": "말레이시아 투자사와 1억 달러 펀드 MOU",
+          "bullets": [
+            {
+              "text": "타지키스탄 투자·국유재산관리위원회, 말레이시아 FINRAN 그룹과 최소 1억 달러 규모 국제투자펀드 설립 MOU 체결 공개(12.22 회사 발표).",
+              "source": "Avesta.tj",
+              "url": "https://avesta.tj/2026/12/23/tadzhikistan-i-malajzijskie-investory-namereny-sozdat-fond-obyomom-100-mln/"
+            },
+            {
+              "text": "MOU 서명 12.10~11 쿠알라룸푸르(라흐몬 대통령 말레이시아 방문 계기). 대상 분야 광업·데이터센터·수력. 펀드 미설립, 출자 확정 미확인."
+            },
+            {
+              "text": "기존 500만 달러 투자 주장은 회사 측 발표로 독립 검증 없음."
             }
           ]
         }
@@ -102,47 +149,40 @@ window.REPORT_DATA = {
       "title": "③ 국제경제·전쟁",
       "items": [
         {
-          "tag": "[이란·미국]",
+          "tag": "[러시아·우크라이나·미국]",
           "countries": [
-            "이란",
+            "러시아",
+            "우크라이나",
             "미국"
           ],
-          "title": "호르무즈 기뢰 피해·미군 봉쇄 선박 타격",
+          "title": "미 중재 성탄 휴전 1단계 개시",
           "bullets": [
             {
-              "text": "이란 해군, 호르무즈 해협 동쪽에서 유조선 1척이 기뢰에 접촉해 화재 발생했다고 발표(Fars 통신 인용). 해당 선박의 AIS 미작동·비승인 항로 이용 주장.",
-              "source": "Interfax",
-              "url": "https://www.interfax.ru/world/1138318"
+              "text": "우크라이나·러시아, 미국 중재 3단계 휴전 중 첫 48시간 성탄 휴전을 12.23 23:01(키이우 시간) 개시.",
+              "source": "Kyiv Independent",
+              "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/"
             },
             {
-              "text": "미 중부사령부(CENTCOM), 12.22 오만만에서 대이란 봉쇄 돌파 시도한 파나마 선적 화물선 M/V Ken G 선미를 정밀유도탄으로 타격·추진계통 무력화 발표. 7월 중순 봉쇄 재개 이후 상선 175척 차단·8척 무력화 주장.",
-              "source": "Interfax",
-              "url": "https://www.interfax.ru/world/1138320"
-            },
-            {
-              "text": "12.22 브렌트유 2월물 배럴당 약 93.38달러(+3.06%), WTI 약 84.47달러(+3.43%)(모스크바 시각 18:34 기준). 선박 피해 선명·피해 규모는 미공개.",
-              "source": "Interfax",
-              "url": "https://www.interfax.ru/business/1138264"
+              "text": "휴전 일정: 12.23~25(성탄), 12.30~1.1(신년), 1.5~7(정교회 성탄). 휴전 직전 러시아 공습으로 최소 15명 사망·66명 부상(현지 당국). 이행 여부는 미확인."
             }
           ]
         },
         {
-          "tag": "[러시아·우크라이나]",
+          "tag": "[미국·이란·이스라엘]",
           "countries": [
-            "러시아",
-            "우크라이나"
+            "미국",
+            "이란",
+            "이스라엘"
           ],
-          "title": "모스크바 드론 공격·성탄 휴전 앞둬",
+          "title": "트럼프, 대이란 추가 공습 계획 없음",
           "bullets": [
             {
-              "text": "소뱌닌 모스크바 시장, 12.22 밤~12.23 새벽 모스크바로 향하던 무인기 17대 격추 발표(전날 저녁 9대 별도).",
-              "source": "Interfax",
-              "url": "https://www.interfax.ru/moscow/1138321"
+              "text": "트럼프 대통령, 12.22 아이젠코트 이스라엘 신임 총리와 회담 후 현 단계 대이란 추가 군사작전 계획 없음 언급(BBC 러시아어판·Reuters 인용 보도).",
+              "source": "Asia-Plus",
+              "url": "https://asiaplus.news/en/2026/12/23/trump-rules-out-strikes-on-iran-after-talks-with-israels-new-prime-minister/"
             },
             {
-              "text": "러 국방부가 기존 발표(12.14)한 서방 성탄 휴전은 모스크바 시각 12.24 00:01~12.26 00:01, 이어 신년(12.31~1.2)·정교회 성탄(1.6~1.8) 휴전 예정. 이행 여부는 미확인.",
-              "source": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+              "text": "발언 후 국제유가 하락 보도. 호르무즈 해협 관련 미·이란 협상은 지속적 합의 미도출. 향후 군사행동 배제는 아님."
             }
           ]
         }
@@ -153,59 +193,37 @@ window.REPORT_DATA = {
       "title": "④ 인근국",
       "items": [
         {
-          "tag": "[우즈베키스탄·미국]",
+          "tag": "[우즈베키스탄]",
           "countries": [
-            "우즈베키스탄",
-            "미국"
+            "우즈베키스탄"
           ],
-          "title": "미 DFC와 2.5억 달러 투자지주사 설립",
+          "title": "겨울방학 연장으로 전력·가스 절감",
           "bullets": [
             {
-              "text": "미 국제개발금융공사(DFC)와 우즈베키스탄 재건개발기금, 공동 투자지주사 USIP Equity Holdco 설립 보도(DFC 문서 근거, Fergana 인용).",
-              "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/12/22/uzbekistan-i-ssha-vlozhat-250-mln-v-sovmestnyj-investitsionnyj-holding/"
+              "text": "우즈베키스탄 에너지부, 학교·대학 겨울방학 연장으로 전력 약 1억 kWh·가스 1,300만㎥ 절감 전망 발표(AKIpress 보도).",
+              "source": "AKIpress",
+              "url": "https://akipress.com/news:938282/"
             },
             {
-              "text": "자본금 2억5천만 달러(DFC 1억 달러·40%, 우즈벡 기금 1억5천만 달러·60%), 미 측 개별 사업 직접대출 최대 20억 달러 별도 가능. 인프라·핵심광물·물류·첨단제조·ICT·제약·화학 대상. 서명·출자 집행 단계는 미확인."
+              "text": "방학 기간 12.21~2027.1.17(교육부 12.16 결정). 국내 가스 가용량 전년 대비 12% 감소, 11~12월 동부 방향 가스수출 중단(에너지부 12.17 발표) 배경. 키르기스 전력 수입 경유 차질과 연계 확인 필요."
             }
           ]
         },
         {
-          "tag": "[투르크메니스탄·아프가니스탄]",
+          "tag": "[이란·우즈베키스탄]",
           "countries": [
-            "투르크메니스탄",
-            "아프가니스탄"
+            "이란",
+            "우즈베키스탄"
           ],
-          "title": "2027년 전력공급 계약 갱신 합의",
+          "title": "이란, 우즈벡 화물차 연료차액 수수료 50% 인하",
           "bullets": [
             {
-              "text": "아프간 전력공사(DABS)와 투르크메네네르고, 화상회의에서 2027년 전력 구매계약 갱신 합의(12.22, DABS 발표 인용).",
-              "source": "Trend",
-              "url": "https://www.trend.az/casia/turkmenistan/4260602.html"
+              "text": "우즈베키스탄 교통부, 이란이 12월부터 우즈벡 국제화물 운송사에 대한 연료가격 차액 수수료를 절반으로 인하했다고 발표.",
+              "source": "AKIpress",
+              "url": "https://akipress.com/news:938215/"
             },
             {
-              "text": "공급량·가격 미공개, 계약서는 '가까운 시일 내' 서명 예정으로 미서명 단계. 투르크메니스탄–아프간–파키스탄(TAP) 송전사업 연계 언급."
-            }
-          ]
-        },
-        {
-          "tag": "[중앙아·아제르바이잔]",
-          "countries": [
-            "카자흐스탄",
-            "우즈베키스탄",
-            "키르기스스탄",
-            "타지키스탄",
-            "아제르바이잔"
-          ],
-          "title": "역내 5개국 결제시스템 연계 착수",
-          "bullets": [
-            {
-              "text": "카자흐·우즈벡·키르기스·타지크·아제르바이잔 중앙은행과 국가결제시스템 운영사, 알마티에서 첫 공동 실무그룹 회의 개최 보도(Exclusive.kz 인용).",
-              "source": "24.kg",
-              "url": "https://24.kg/en/article/central-asian-countries-to-integrate-their-payment-systems-media"
-            },
-            {
-              "text": "1단계 QR 결제 연계, 2027년 첫 시범거래 계획, 단계별 로드맵 작성 예정. 휴대폰번호 송금·해외 온라인 구매·기업간 결제는 후속 단계 검토. 협정 서명·운영 개시는 미발표."
+              "text": "수수료 금액·이란 측 제안 신규 운송회랑 명칭은 유료 본문으로 미확인."
             }
           ]
         }
@@ -216,41 +234,40 @@ window.REPORT_DATA = {
       "title": "⑤ 오늘 확인할 것",
       "items": [
         {
-          "tag": "[키르기스스탄·미국]",
-          "countries": [
-            "키르기스스탄",
-            "미국"
-          ],
-          "title": "TCEF 공동펀드 공식 확인",
-          "bullets": [
-            {
-              "text": "키르기스 경제상업부·TCEF의 공식 발표 여부, 펀드 출자 구조(미 정부 재원 포함 여부)·서명 일정 확인 필요."
-            }
-          ]
-        },
-        {
-          "tag": "[키르기스스탄]",
+          "tag": "[키르기스스탄·EAEU]",
           "countries": [
             "키르기스스탄"
           ],
-          "title": "전력 제한·대선 일정",
+          "title": "EAEU 2027년 전기차 쿼터 결정문",
           "bullets": [
             {
-              "text": "에너지부의 순환 단전 결정 여부·전력 수입 계획, 12.23 개시 대통령 선거운동 관련 중앙선관위 공지 확인 필요."
+              "text": "최고유라시아경제위원회 결정문(2027년 수입쿼터 포함) 공식 게재 여부와 키르기스 내각 후속 조치 확인 필요."
             }
           ]
         },
         {
-          "tag": "[이란·러시아·우크라이나]",
+          "tag": "[타지키스탄]",
           "countries": [
-            "이란",
-            "러시아",
-            "우크라이나"
+            "타지키스탄"
           ],
-          "title": "호르무즈 통항·성탄 휴전 이행",
+          "title": "부가세·세법 개정 세부",
           "bullets": [
             {
-              "text": "호르무즈 기뢰 피해 선박 선명·선적 공개 여부와 12.24 개시 러–우 성탄 휴전 이행 여부 확인 필요."
+              "text": "상원 통과 조세법·관세법 개정안의 업종별 부가세율·면세 항목과 대통령 서명 여부 확인 필요."
+            }
+          ]
+        },
+        {
+          "tag": "[한국·키르기스스탄·타지키스탄]",
+          "countries": [
+            "한국",
+            "키르기스스탄",
+            "타지키스탄"
+          ],
+          "title": "한국 관련 신규 발표",
+          "bullets": [
+            {
+              "text": "양국 주재 한국대사·주한 양국 대사 인사 및 KOTRA·KOICA 신규 사업 발표 여부 확인 필요(최근 24시간 신규 발표 미확인)."
             }
           ]
         }
@@ -258,10 +275,9 @@ window.REPORT_DATA = {
     }
   ],
   "notes": [
-    "① 한국 관련: 수집 구간 내 한–키르기스/한–타지키스 고위급·기업 협력 보도 원문 미확인. 사전 후보(호산대 경북학당, 키르기스 학교 한국문화 페스티벌 등)는 Google News 경유 URL만 있어 원문 미확인으로 제외.",
-    "대사 인사: 양국 주재 한국대사·주한 양국 대사 신규 임명·부임 발표 미확인(① 항목 없어 별도 기재).",
-    "Reuters 사이트 접속 불가로 국제 항목은 Interfax 등으로 대체.",
-    "Asia-Plus 기사 일부 유료 본문으로 세부 수치(외국인 투자 비중, 결정 주체) 미확인.",
-    "Interfax 게시 시각은 모스크바 시각(UTC+3) 기준으로 기재."
+    "한국 관련(①): 최근 24시간 및 누락 보완 범위(12.21~) 내 한–키르기스/한–타지키스탄 면담·협력·대사 인사 신규 발표 미확인. 12.16 비슈케크 KOTRA·한국대사관 비즈니스 조찬, 12.17 두샨베 「타지키스탄–한국 2026」 비즈니스포럼은 범위 밖이어서 제외.",
+    "Kabar(kabar.kg) 접속 오류(HTTP 410), Trend.az 중앙아 목록 페이지 404로 미확인.",
+    "Reuters 원문 URL 미확인: 우크라이나 휴전·이란 관련은 Kyiv Independent·Asia-Plus 보도로 대체.",
+    "AKIpress 기사(전기버스 비준, 우즈베키스탄 에너지 절감, 이란 수수료)는 유료 본문으로 리드 부분만 확인."
   ]
 };
