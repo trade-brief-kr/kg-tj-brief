@@ -1,8 +1,8 @@
 window.REPORT_DATA = {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T08:22:00+09:00",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T08:19:00+09:00",
   "coverage": "최근 24시간 발표 중심",
-  "headline": "키르기스, 2026년 투자협정 34건·36억 달러 체결 집계 발표…타지크, 2027년 '인공지능의 해' 지정",
+  "headline": "키르기스스탄, 제재 위험 기업 96곳 청산·국영은행 381개사 계좌 폐쇄",
   "sections": [
     {
       "id": "korea",
@@ -14,106 +14,123 @@ window.REPORT_DATA = {
       "title": "② 타지키스탄·키르기스스탄",
       "items": [
         {
-          "tag": "[키르기스스탄]",
+          "tag": "[키르기스스탄·EU]",
           "countries": [
-            "키르기스스탄"
+            "키르기스스탄",
+            "EU"
           ],
-          "title": "2026년 투자협정 34건·36억 달러 집계",
+          "title": "제재 위험 기업 96곳 청산",
           "bullets": [
             {
-              "text": "라브샨벡 사비로프 대통령 직속 국가투자청장, 12.28 Kabar 기자회견에서 2026년 내각–투자자 간 투자협정 34건·36억 달러 체결 발표.",
-              "source": "Economist.kg",
-              "url": "https://economist.kg/ekonomika/2026/12/28/natsagentstvo-po-investitsiiam-soprovozhdaet-183-proekta-na-42-6-mlrd/"
+              "text": "키르기스스탄 경제상업부, 범부처 실무그룹 회의 결과로 2026.12.28 기준 제재 위험 관련 기업 96곳 청산·60곳 점검 중이라고 발표.",
+              "source": "24.kg",
+              "url": "https://24.kg/article/sankcionnye-riski-v-kyrgyzstane-likvidirovali-eshe-bolee-40-kompanij"
             },
             {
-              "text": "지원 중인 사업 183건·426억 달러(지원 단계), 신규 투자제안 87건·228억 달러(등록 단계), PPP 협정 20건·280억 솜 이상(체결)으로 단계 구분. 1~9월 FDI 유입 실적 13억6,500만 달러(전년 대비 54.3% 증가)."
+              "text": "국영 Eldik Bank 249개사(가상자산 43개사)·ABank 132개사 등 합계 381개사 계좌 폐쇄, 각각 4.7만 건·3.9만 건 이상 거래 거부. 국립은행의 의심거래 모니터링 회의 예정."
             },
             {
-              "text": "투자국·투자자 명단 미공개. 협정 금액의 집행·착공 여부 미확인."
+              "text": "배경: 12월 EU의 MBANK·가상자산 부문 제재. 청산 기업 명단·추가 조치 일정 미공개."
             }
           ]
         },
         {
-          "tag": "[키르기스스탄·미국·EBRD]",
+          "tag": "[키르기스스탄·미국]",
           "countries": [
             "키르기스스탄",
             "미국"
           ],
-          "title": "신임 美대사·EBRD와 협력 협의",
+          "title": "의회의장–신임 美대사 비자·직항 협의",
           "bullets": [
             {
-              "text": "바키트 시디코프 경제상무장관, 12.28 스티븐 길런 신임 주키르기스 미국대사와 면담. 무역·경제 협력 확대, 기업 간 협력 강화 협의.",
+              "text": "마마탈리예프 의회(조고르쿠 케네시) 의장, 12.29 스티븐 길런 신임 주키르기스 미국대사와 면담. 키르기스 국민 비자 제한 완화·직항 재개·공동 투자사업 협의.",
               "source": "24.kg",
-              "url": "https://24.kg/en/article/kyrgyzstan-and-us-plan-to-expand-economic-cooperation"
+              "url": "https://24.kg/article/kyrgyzstan-predlozhil-ssha-smyagchit-vizovye-ogranicheniya-i-otkryt-aviarejsy"
             },
             {
-              "text": "다니야르 아만겔디예프 제1부총리, 노디라 만수로바 EBRD 키르기스·타지크·투르크메니스탄 지역대표와 면담. 우선 부문 공동사업 확대 협의.",
-              "source": "24.kg",
-              "url": "https://24.kg/en/article/ebrd-gives-positive-assessment-of-kyrgyzstans-economic-development"
-            },
-            {
-              "text": "두 면담 모두 협의 단계. 서명 문서·사업명·금액 미발표."
+              "text": "협의 단계. 비자 완화·직항 재개 관련 합의·일정 미발표. 길런 대사, 12.28 시디코프 경제상업장관과도 면담."
             }
           ]
         },
         {
-          "tag": "[키르기스스탄·러시아]",
+          "tag": "[키르기스스탄]",
           "countries": [
-            "키르기스스탄",
-            "러시아"
+            "키르기스스탄"
           ],
-          "title": "대러 고출력 차량 우회수입 주경로",
+          "title": "마일루수 산업단지 5개사 입주협약",
           "bullets": [
             {
-              "text": "러시아 분석기관 Autostat 대표, 160마력 초과 외국산 신차의 러시아 병행수입 중 56%가 키르기스스탄 경유라고 집계.",
+              "text": "키르기스스탄 경제상업부, 12.29 마일루수 산업단지(구 램프공장 부지) 입주기업 5개사와 협약 체결. 신고 투자액 합계 2,141만 달러·일자리 1,020개 계획.",
               "source": "24.kg",
-              "url": "https://24.kg/en/article/kyrgyzstan-becomes-main-transit-route-for-high-powered-cars-supplied-to-russia"
+              "url": "https://24.kg/article/v-industrialnyj-park-v-majluu-suu-planiruyut-vlozhit-bolee-dollar20-milliona"
             },
             {
-              "text": "2026년 1~11월 대체경로 신차 수입 19만5,000대(전년 대비 36% 증가). 브랜드 점유율 Toyota 16.8%, Mazda 12.6% 등. 한국 브랜드 언급 없음."
+              "text": "최대 입주사 Arzni(유리용기·음료) 1,321만 달러, Metall Torg Servis(철선·압연) 500만 달러 등. 기업 신고 계획 금액으로 착공·집행 여부 미확인."
+            }
+          ]
+        },
+        {
+          "tag": "[타지키스탄·IMF]",
+          "countries": [
+            "타지키스탄"
+          ],
+          "title": "IMF, 타지키스탄 성장률 전망 상향",
+          "bullets": [
+            {
+              "text": "IMF, 12.2~15 두샨베 협의 미션 결과로 타지키스탄 성장률 전망을 2026년 7.3%→8.2%, 2027년 6.8%→7.3%로 상향.",
+              "source": "Asia-Plus",
+              "url": "https://asiaplus.news/2026/12/29/mvf-vnov-povysil-prognoz-rosta-ekonomiki-tadzhikistana-no-predupredil-o-riskah/"
             },
             {
-              "text": "기사에 제재 관련 언급 없음. 키르기스 당국의 공식 입장·통관 조치 미발표."
+              "text": "위험 요인으로 송금 감소·교역국 성장 둔화·운송로 차질 제시. 10월 외환보유액 69억 달러. 가계대출 비중 72%, 부실채권 비율 7.1%."
+            },
+            {
+              "text": "권고 사항: 에너지 요금 원가 회수 전환·국영기업 투명성 제고. 신규 IMF 금융 프로그램 언급 없음."
             }
           ]
         },
         {
           "tag": "[타지키스탄]",
           "countries": [
-            "타지키스탄"
+            "타지키스탄",
+            "우즈베키스탄",
+            "키르기스스탄"
           ],
-          "title": "2027년 '인공지능의 해' 지정",
+          "title": "타지크 은행 연쇄 장애·사이버공격 확인",
           "bullets": [
             {
-              "text": "라흐몬 대통령, 2027년을 '인공지능의 해'로 선포하는 대통령령 서명(대통령 공식 사이트 발표 인용).",
-              "source": "Asia-Plus",
-              "url": "https://asiaplus.news/en/2026/12/28/2027-officially-declared-year-of-artificial-intelligence-in-tajikistan/"
+              "text": "타지키스탄 국제은행(IBT), 수일간 대규모 사이버공격 피해 공식 확인. 12.26 이후 다수 은행 모바일 송금 장애 발생.",
+              "source": "24.kg",
+              "url": "https://24.kg/article/v-tadzhikistane-banki-stolknulis-so-sboyami-odin-podtverdil-kiberataku"
             },
             {
-              "text": "정부에 1개월 내 실행계획 수립·제출 지시. 공공행정·교육·에너지·금융 등 AI 도입, 국가 AI 모델·타지크어 처리 개발, 국내외 투자 유치 포함."
+              "text": "Amonatbonk 등 다른 은행은 '기술 작업'으로만 설명. 국립은행, 서면 입장 발표 예정. 피해 규모 미발표."
             },
             {
-              "text": "2027년 예산 규모 미명시. 기존 실적으로 AI Conf 2025 계약 20건·1억1,700만 달러(서명 단계) 언급, 집행 여부 미확인."
+              "text": "우즈베키스탄 중앙은행도 12.29 AI 활용 은행 해킹 시도 확인(피해 은행 수·명칭 미공개). 3국 사건 간 연관성 미확인.",
+              "source": "24.kg",
+              "url": "https://24.kg/article/centrobank-uzbekistana-podtverdil-popytki-kiberatak-na-banki-strany"
             }
           ]
         },
         {
-          "tag": "[타지키스탄]",
+          "tag": "[타지키스탄·우즈베키스탄]",
           "countries": [
-            "타지키스탄"
+            "타지키스탄",
+            "우즈베키스탄"
           ],
-          "title": "두샨베 정전 민원·누레크 수위 저하",
+          "title": "타지크 전기차 재활용수수료 인상",
           "bullets": [
             {
-              "text": "두샨베 일부 지역 연일 정전 민원. 배전회사(EDN) 두샨베 지사, 원인을 배전망·변전소 과부하로 설명하고 절전 요청.",
+              "text": "타지키스탄 정부 12.15 결의에 따라 승용 전기차 재활용수수료 11,232→17,496소모니로 인상, 2027년 1월 하순 시행.",
               "source": "Asia-Plus",
-              "url": "https://asiaplus.news/en/2026/12/28/dushanbe-residents-complain-of-power-outages-authorities-urge-public-to-be-patient/"
+              "url": "https://asiaplus.news/2026/12/29/v-uzbekistane-otmenyat-utilsbor-na-nedorogie-elektromobili-v-tadzhikistane-povyshayut/"
             },
             {
-              "text": "누레크 저수지 수위 전년 대비 약 4m 낮음(대통령 언급, 에너지수자원부 확인). 혹한으로 GBAO 파미르-1 등 3개 수력발전소 운전 차질."
+              "text": "딜러·공식 유통사·제조사는 인상 적용 제외(관세청 설명). 하이브리드는 내연기관차 요율 적용."
             },
             {
-              "text": "공식 제한급전 미도입 상태. 해소 시점 미발표. 로군 3호기 2027년 9월 가동 계획(대통령 언급)."
+              "text": "우즈베키스탄은 2만 달러 이하 전기·하이브리드차 수수료를 2029년까지 폐지 방침(대통령 연설). 시행 법령 미발표."
             }
           ]
         }
@@ -124,28 +141,24 @@ window.REPORT_DATA = {
       "title": "③ 국제경제·전쟁",
       "items": [
         {
-          "tag": "[미국·쿠바]",
+          "tag": "[이란·중동]",
           "countries": [
-            "미국",
-            "쿠바",
-            "키르기스스탄"
+            "이란"
           ],
-          "title": "미국, 쿠바 아바나 공습",
+          "title": "호르무즈 인근 유조선 기뢰 피격",
           "bullets": [
             {
-              "text": "트럼프 대통령, 12.28 새벽 아바나항 군사시설·해군 조선소 '정밀 타격' 발표. 쿠바의 드론·미사일 프로그램 겨냥 주장.",
-              "source": "Asia-Plus",
-              "url": "https://asiaplus.news/en/2026/12/28/trump-says-us-struck-cuba/"
+              "text": "이란 해군, 호르무즈 해협 동쪽에서 유조선 1척이 기뢰에 피격돼 화재 발생했다고 발표(IRIB 인용).",
+              "source": "Interfax",
+              "url": "https://www.interfax.ru/world/1139688"
             },
             {
-              "text": "쿠바 외무부 '침략 행위' 규탄. 러시아·중국·유엔 사무총장 규탄 또는 자제 촉구.",
-              "source": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+              "text": "이란 측 주장: AIS 끈 채 미승인 항로 운항. 선명·선적·피해 규모 및 독립 확인 미확인."
             },
             {
-              "text": "키르기스 외무부, 확전 우려 표명·당사자 최대 자제 촉구 성명. 미국 측 타격 결과는 독립 확인 미완료.",
-              "source": "24.kg",
-              "url": "https://24.kg/article/kyrgyzstan-vyrazil-obespokoennost-v-svyazi-s-udarami-po-kube"
+              "text": "12.29 이라크 남부 해안 유조선 인근에서도 포탄 폭발 보도.",
+              "source": "Interfax",
+              "url": "https://www.interfax.ru/world/1139626"
             }
           ]
         },
@@ -153,20 +166,20 @@ window.REPORT_DATA = {
           "tag": "[러시아·우크라이나]",
           "countries": [
             "러시아",
-            "우크라이나"
+            "우크라이나",
+            "미국"
           ],
-          "title": "러, 우크라 공습·키이우 정전",
+          "title": "러·우 '700대700' 포로 교환 합의",
           "bullets": [
             {
-              "text": "러시아 공습으로 우크라이나에서 최소 4명 사망, 키이우·주변 지역 정전(DTEK 발표).",
-              "source": "France 24 (AP)",
-              "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+              "text": "메딘스키 러 대통령 보좌관, 아부다비 합의에 따라 12.30~31 러·우 포로 700명씩 교환 예정이라고 발표. 트럼프 美대통령 환영.",
+              "source": "Interfax",
+              "url": "https://www.interfax.ru/world/1139640"
             },
             {
-              "text": "젤렌스키 대통령, 러시아의 대규모 공습 준비 정보 공개. 우크라이나 총참모부, 미사일 최대 70기 사용 가능성 언급."
-            },
-            {
-              "text": "연휴 휴전 예정 기간 12.31~1.2, 1.6~1.8. 이행 여부 미확인."
+              "text": "합의 단계. 교환 실행 여부 미확인. 트럼프, 신년 휴전 준수 기대 언급(휴전 조건 미발표).",
+              "source": "Interfax",
+              "url": "https://www.interfax.ru/world/1139644"
             }
           ]
         }
@@ -177,41 +190,19 @@ window.REPORT_DATA = {
       "title": "④ 인근국",
       "items": [
         {
-          "tag": "[카자흐스탄]",
+          "tag": "[우즈베키스탄]",
           "countries": [
-            "카자흐스탄"
+            "우즈베키스탄"
           ],
-          "title": "샤칼리예프, 부총리 겸 무역통합장관",
+          "title": "우즈벡 가스 수출 35% 감소·수입 39% 증가",
           "bullets": [
             {
-              "text": "토카예프 대통령, 12.28 대통령령으로 아르만 샤칼리예프 무역통합장관을 부총리 겸 무역통합장관에 임명.",
-              "source": "Tengrinews",
-              "url": "https://tengrinews.kz/kazakhstan_news/arman-shakkaliev-stal-zamestitelem-premer-ministra-616150/"
+              "text": "우즈베키스탄 통계위원회 집계 1~11월 천연가스 수출 4억 490만 달러(-35.1%), 수입 20억 3천만 달러(+39.3%).",
+              "source": "Interfax",
+              "url": "https://www.interfax.ru/world/1139614"
             },
             {
-              "text": "장관직 유지 겸임. 부총리 업무 분장(EAEU·통상 담당 범위) 미발표."
-            }
-          ]
-        },
-        {
-          "tag": "[러시아·중앙아시아]",
-          "countries": [
-            "러시아",
-            "카자흐스탄",
-            "키르기스스탄",
-            "타지키스탄",
-            "우즈베키스탄",
-            "투르크메니스탄"
-          ],
-          "title": "러–중앙아 외교장관 화상회의",
-          "bullets": [
-            {
-              "text": "러시아·중앙아시아 5개국 외교장관(투르크메니스탄은 차관) 제10차 회의, 12.24 화상 개최. 결과는 러시아 외무부 발표 인용 보도.",
-              "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/12/28/rossiya-i-strany-tsentralnoj-azii-obsudili-voprosy-bezopasnosti-i-sotrudnichestva/"
-            },
-            {
-              "text": "2025~2027 공동행동계획 이행, 경제·교통·보건·교육·환경 6자 실무그룹 협의. 2027년 6자 접촉 일정 논의. 신규 합의 문서 미발표."
+              "text": "같은 기간 천연가스 생산 327억㎥(-15.9%). 석유제품 수출 7억 9,970만 달러(+29.9%). 교역 상대국별 내역 미공개."
             }
           ]
         }
@@ -222,14 +213,14 @@ window.REPORT_DATA = {
       "title": "⑤ 오늘 확인할 것",
       "items": [
         {
-          "tag": "[키르기스스탄]",
+          "tag": "[키르기스스탄·EU]",
           "countries": [
             "키르기스스탄"
           ],
-          "title": "투자협정 34건 세부 목록",
+          "title": "제재 대응 후속 조치",
           "bullets": [
             {
-              "text": "국가투자청 발표 투자협정 34건의 투자국·사업 목록 공개 여부와 한국 기업 포함 여부 확인 필요."
+              "text": "키르기스 국립은행의 은행권 의심거래 모니터링 회의 일정·결과와 청산 대상 기업 명단 공개 여부 확인 필요."
             }
           ]
         },
@@ -238,23 +229,23 @@ window.REPORT_DATA = {
           "countries": [
             "타지키스탄"
           ],
-          "title": "'AI의 해' 실행계획 공개",
+          "title": "은행 장애 공식 설명",
           "bullets": [
             {
-              "text": "정부 실행계획(1개월 내 제출) 공개 여부, 외국 기업 참여·재원 조건 확인 필요."
+              "text": "타지키스탄 국립은행 서면 입장 발표 여부와 IBT 외 은행의 사이버공격 피해 확인 여부 확인 필요."
             }
           ]
         },
         {
-          "tag": "[타지키스탄·키르기스스탄]",
+          "tag": "[러시아·우크라이나]",
           "countries": [
-            "타지키스탄",
-            "키르기스스탄"
+            "러시아",
+            "우크라이나"
           ],
-          "title": "겨울철 전력 제한 여부",
+          "title": "포로 교환 실행 여부",
           "bullets": [
             {
-              "text": "타지크 제한급전 도입 여부와 키르기스 전력 부하 감축 조치 지속 여부 확인 필요."
+              "text": "12.30~31 '700대700' 포로 교환 실제 이행 여부와 신년 휴전 관련 공식 발표 확인 필요."
             }
           ]
         }
@@ -262,10 +253,9 @@ window.REPORT_DATA = {
     }
   ],
   "notes": [
-    "대사 인사: 주키르기스·주타지키스탄 한국대사, 주한 양국 대사 관련 신규 발표 미확인.",
-    "한국 관련(①): 수집 구간 내 한–키르기스·한–타지키스탄 고위급 면담·협력 보도 미확인.",
-    "AKIpress 기사 다수 유료 구독 제한으로 본문 미확인. 같은 사안은 Economist.kg·24.kg로 대체.",
-    "호르무즈 유조선 피격·유가 관련 12.28 보도는 Investing.com 기사만 확인됨(최초 게시 12.27). Reuters 원문 URL을 확인하지 못해 제외.",
-    "NPR 기사 접속 시간 초과로 확인 불가."
+    "대사 인사: 주키르기스·주타지키스탄 한국대사, 주한 키르기스·타지키스탄 대사 관련 신규 발표 미확인.",
+    "한–키르기스·한–타지키스탄 관련 24시간 내 고위급 면담·협력 보도 미확인(① 항목 없음).",
+    "Asia-Plus 게시 시각은 사이트 표시 시각(시간대 미표기)으로, 두샨베 시간(+05:00) 기준으로 기재.",
+    "AKIpress의 EBRD 나린 상수도 협정(€250만) 의회 제출 기사는 유료 구간으로 대출·무상 구분 미확인해 제외."
   ]
 };
