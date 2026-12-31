@@ -1,89 +1,111 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T08:18:00+09:00",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:24:00+09:00",
   "coverage": "최근 24시간 발표 중심",
-  "headline": "타지크 국립은행, 은행권 대규모 사이버공격 중 해킹 시도 차단 언급…피해 규모·공격 주체 미발표",
+  "headline": "외교부, 김광재 주키르기즈 대사를 주칭다오 총영사로 발령, 후임 대사 미발표",
   "sections": [
     {
       "id": "korea",
       "title": "① 한국 관련 외교·인사",
-      "items": []
+      "items": [
+        {
+          "tag": "[한국·키르기스스탄]",
+          "countries": [
+            "한국",
+            "키르기스스탄"
+          ],
+          "title": "주키르기즈 대사 이동 인사",
+          "bullets": [
+            {
+              "text": "외교부, 12.31 공관장 인사에서 김광재 주키르기즈공화국 대사를 주칭다오 총영사로 임명.",
+              "source": "뉴스핌",
+              "url": "https://www.newspim.com/news/view/20261231000676"
+            },
+            {
+              "text": "후임 주키르기즈 대사 및 이임·부임 일자는 미발표. 같은 인사의 다른 건은 정기용 전 기후변화대사의 주요르단 대사 임명."
+            },
+            {
+              "text": "대사 인사: 주타지키스탄 한국대사, 주한 키르기스스탄·타지키스탄 대사 관련 신규 발표 미확인."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "kg_tj",
       "title": "② 타지키스탄·키르기스스탄",
       "items": [
         {
-          "tag": "[타지키스탄]",
-          "countries": [
-            "타지키스탄"
-          ],
-          "title": "국립은행, 사이버공격 세부 설명",
-          "bullets": [
-            {
-              "text": "타지키스탄 국립은행 관계자(익명), 수일간 이어진 대규모 사이버공격 중 은행 시스템 해킹 시도 차단 언급(Sputnik.tj 12.29 보도 인용).",
-              "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/12/30/v-natsbanke-tadzhikistana-raskryli-podrobnosti-kiberataki-na-bankovskuyu-sistemu-strany/"
-            },
-            {
-              "text": "Amonatbank 서비스 일시 장애, 타지키스탄국제은행(IBT) 대규모 공격 확인·일부 서비스 제한. 모바일앱·송금 지연, 두샨베·후잔드 지점 혼잡 보도."
-            },
-            {
-              "text": "국립은행 실명 공식 발표 아님(익명 관계자 발언). 데이터 유출 여부·공격 주체·공격 개시일 미발표."
-            }
-          ]
-        },
-        {
-          "tag": "[타지키스탄·러시아]",
-          "countries": [
-            "타지키스탄",
-            "러시아",
-            "아프가니스탄"
-          ],
-          "title": "러, 타-아프간 국경 강화 지원 언급",
-          "bullets": [
-            {
-              "text": "판킨 러시아 외무차관, CSTO 매체 인터뷰에서 CSTO 타-아프간 국경 강화 정부간 프로그램 이행 지속·2027 타지키스탄 CSTO 의장국 우선과제 지지 언급(Interfax 인용 보도).",
-              "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/12/30/rossiya-pomozhet-tadzhikistanu-ukrepit-granitsu-s-afganistanom/"
-            },
-            {
-              "text": "2027년 타지키스탄 내 CSTO 연합훈련(전자전 부대 첫 참가) 예정, 2042년까지 타지크군 현대화 프로그램 따른 무기 공급 지속 언급. 지원 금액 미발표."
-            }
-          ]
-        },
-        {
-          "tag": "[키르기스스탄·중국]",
+          "tag": "[키르기스스탄]",
           "countries": [
             "키르기스스탄",
             "중국"
           ],
-          "title": "토루가르트·이르케슈탐 검문소 1일 폐쇄",
+          "title": "석탄 도로 수출 금지 6개월 연장",
           "bullets": [
             {
-              "text": "키르기스 국경청, 대중국 토루가르트·이르케슈탐 검문소 2027.1.1 신정 휴무로 인원·차량·화물 통과 중단 발표.",
+              "text": "키르기스스탄 내각, 석탄 도로 수출 6개월 임시 금지 결의 공개(카심알리예프 내각의장 서명). 2026.6.20 기존 고체연료 운송 결의는 폐지.",
               "source": "24.kg",
-              "url": "https://24.kg/en/article/torugart-irkeshtam-checkpoints-on-kyrgyz-chinese-border-to-close-on-january-1"
+              "url": "https://24.kg/en/article/kyrgyzstan-extends-ban-on-coal-exports-for-another-six-months"
             },
             {
-              "text": "1.2 08:00 통과 재개 예정. 화물 적체 규모 미발표."
+              "text": "예외: 대중국 이르케슈탐·토루가르트 도로 검문소 경유 고체연료 운송, 국영 키르기즈쾨뮈르의 다른 검문소 경유 도로 수출. 경제상업부·외교부가 WTO·유라시아경제위원회·CIS 집행위에 통보 예정."
+            },
+            {
+              "text": "결의 서명일·시행 시작일·종료일은 기사상 미기재."
             }
           ]
         },
         {
-          "tag": "[키르기스스탄]",
+          "tag": "[타지키스탄]",
           "countries": [
-            "키르기스스탄"
+            "타지키스탄"
           ],
-          "title": "1~9월 외국인직접투자 13.65억 달러",
+          "title": "로군 수력발전소 3호기 2027년 가동 계획",
           "bullets": [
             {
-              "text": "키르기스스탄 2026년 1~9월 FDI 유입 13억6,520만 달러, 전년 동기 대비 54.3% 증가 보도.",
-              "source": "24.kg",
-              "url": "https://24.kg/en/article/foreign-investments-in-kyrgyzstan-exceed-dollar13-billion"
+              "text": "라흐몬 대통령, 2027년 신년 축사에서 로군 수력발전소 3호기 2027년 가동 계획 언급.",
+              "source": "Khovar",
+              "url": "https://khovar.tj/rus/2026/12/v-2027-godu-planiruetsya-vvod-v-ekspluatatsiyu-tretego-agregata-krupnejshego-obekta-perioda-nezavisimosti-rogunskoj-ges/"
             },
             {
-              "text": "중국 5억6,070만 달러(41.1%), 러시아 2억9,630만 달러(21.7%), 튀르키예 1억8,680만 달러(13.7%), 카자흐스탄 6,470만 달러 순. 유출 3억6,110만 달러(-10.5%). 한국 투자액 기사 미기재."
+              "text": "가동 목표 월·설비용량·사업비·재원은 기사상 미기재. 계획 언급 단계이며 착공·준공 일정 공식 발표 아님."
+            }
+          ]
+        },
+        {
+          "tag": "[타지키스탄·카자흐스탄]",
+          "countries": [
+            "타지키스탄",
+            "카자흐스탄"
+          ],
+          "title": "카자흐 휘발유 대타지 수출 감소",
+          "bullets": [
+            {
+              "text": "카자흐스탄 통계국 자료 기준 2026.1~10월 대타지키스탄 휘발유 수출 6,950톤, 632만 달러 보도.",
+              "source": "Asia-Plus",
+              "url": "https://asiaplus.news/en/2026/12/31/kazakhstan-cuts-gasoline-supplies-to-tajikistan-but-their-value-rises/"
+            },
+            {
+              "text": "톤당 평균가격 약 41% 상승, 타지키스탄 국내 휘발유 생산 15배 이상 감소 언급. 전년 동기 물량 비교치는 유료 본문이라 미확인."
+            }
+          ]
+        },
+        {
+          "tag": "[키르기스스탄·타지키스탄]",
+          "countries": [
+            "키르기스스탄",
+            "타지키스탄"
+          ],
+          "title": "키-타 국경 펜스 346km 설치",
+          "bullets": [
+            {
+              "text": "사티모프 키르기스스탄 국경청장, 최근 2년간 키르기스-타지키스탄 국경에 346km 이상 펜스 설치 및 국경 강화 공사 완료 발언(비린치 라디오).",
+              "source": "24.kg",
+              "url": "https://24.kg/en/article/more-than-346-kilometers-of-fencing-installed-along-kyrgyz-tajik-border"
+            },
+            {
+              "text": "국경 획정 과정에서 순찰용 도로 300km 이상 건설. 사업비·검문소 운영 변화는 미언급."
             }
           ]
         }
@@ -99,15 +121,15 @@
             "러시아",
             "우크라이나"
           ],
-          "title": "러·우 포로 350명씩 교환 실행",
+          "title": "신년 48시간 휴전 돌입, 포로 교환 지속",
           "bullets": [
             {
-              "text": "러시아·우크라이나, 12.30 각 350명 포로 교환 실행(미국 중재). 같은 날 러시아 미사일 약 55발·드론 약 350기 공습, 전국 전력망 피해 보도(Reuters 기사 재게재).",
-              "source": "Reuters (GV Wire 재게재)",
-              "url": "https://gvwire.com/2026/12/30/kyiv-moscow-swap-pows-as-russia-pounds-ukraine-ahead-of-new-year-truce/"
+              "text": "러시아·우크라이나, 12.31부터 48시간 신년 휴전 돌입. 벨라루스에서 양측 각 350명 포로 교환, 이달 누적 3,400명 이상 귀환(AP).",
+              "source": "ABC News(AP)",
+              "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
             },
             {
-              "text": "이번 주 각 700명 교환 예정 중 1단계 실행분. 1월 초 각 500명 추가 교환 합의(아라하미야) 보도. 48시간 신년 휴전 12.30 21:00 GMT 개시 예정, 잔여분 교환·휴전 준수 여부 미확인."
+              "text": "1.7 전후 양측 각 500명 추가 교환 계획(아라하미야 언급), 1.6~8 정교회 성탄 휴전 예정. 휴전 직전 러시아의 키이우 등 공습 및 상호 위반 주장 지속, 이행 여부 미확인."
             }
           ]
         },
@@ -115,17 +137,17 @@
           "tag": "[이란·중동]",
           "countries": [
             "이란",
-            "사우디아라비아"
+            "미국"
           ],
-          "title": "호르무즈·홍해 유조선 피격 지속",
+          "title": "브렌트유 연간 48% 상승 마감",
           "bullets": [
             {
-              "text": "UKMTO, 12.30 호르무즈 해협 입항 유조선 및 사우디 지잔 정유소 인근 유조선 미확인 발사체 피격 보고(선원 무사).",
-              "source": "Gulf News",
-              "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+              "text": "12.31 브렌트유 근월물 7% 오른 배럴당 90.33달러, WTI 5.9% 오른 80.87달러 마감. 미국의 대이란 대규모 재공습 검토 NYT 보도 영향.",
+              "source": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
             },
             {
-              "text": "12.30 싱가포르 시간 14:27 기준 브렌트 배럴당 88.40달러(-1.09%), WTI 78달러(-1.18%). 이란, 제재 해제·해상봉쇄 종료 전 협상 불가 입장. 이란 해군 주장 '기뢰 피격'은 독립 검증 미확인."
+              "text": "2026년 연간 상승률 브렌트 48%, WTI 약 41%로 2021년 이후 최대. 재공습은 최종 결정 미확인. 12월은 호르무즈 일대 선박 공격이 개전(2.28) 이후 가장 많았던 달."
             }
           ]
         }
@@ -136,38 +158,21 @@
       "title": "④ 인근국",
       "items": [
         {
-          "tag": "[키르기스스탄·우즈베키스탄]",
-          "countries": [
-            "키르기스스탄",
-            "우즈베키스탄",
-            "타지키스탄"
-          ],
-          "title": "키-우즈벡 국경 표지 설치 2027년 완료 목표",
-          "bullets": [
-            {
-              "text": "사티모프 키르기스 국경청장, 우즈베키스탄과의 국경 획정(표지 설치) 2027년 말 완료 목표 언급. 바트켄 지역 표지 50개 이상 설치.",
-              "source": "24.kg",
-              "url": "https://24.kg/en/article/kyrgyzstan-aims-to-complete-border-demarcation-with-uzbekistan-in-2027"
-            },
-            {
-              "text": "동절기 작업 중단, 내년 초 재개 예정. 키-타지크 구간 2025~2026년 펜스 346km·도로 300km 이상 공사 완료 언급."
-            }
-          ]
-        },
-        {
           "tag": "[카자흐스탄]",
           "countries": [
             "카자흐스탄"
           ],
-          "title": "새 헌법 따른 첫 대선 실시 제안",
+          "title": "토카예프, 정치개혁 사실상 완료 언급",
           "bullets": [
             {
-              "text": "카자흐 여당 '아디레트(Adilet)' 의원단(아이마감베토프 의원), 쿠룰타이 회의에서 신헌법 따른 첫 대통령선거 실시 제안(Interfax 인용 보도).",
-              "source": "Avesta.tj",
-              "url": "https://avesta.tj/2026/12/30/v-kazahstane-predlozhili-provesti-pervye-prezidentskie-vybory-po-novoj-konstitutsii/"
+              "text": "토카예프 대통령, 신년 축사에서 정치개혁 사실상 완료 언급. 새 헌법 채택, 부통령직·국민평의회 신설 등 열거. GDP 약 4,000억 달러, 1인당 1만 9,300달러 이상 언급.",
+              "source": "RIA Novosti",
+              "url": "https://ria.ru/20261231/tokaev-2142748251.html"
             },
             {
-              "text": "제안 단계. 선거 일자 미제시, 대통령 결정 미발표. 기존 일정상 차기 대선은 토카예프 임기 만료(2029년 가을) 이후."
+              "text": "조기 대선 제안(아이마감베토프 의원)에 대해 대통령 대변인은 의원 개인 발의로 '이해'한다는 입장. 대선 공고는 쿠룰타이 권한이며 헌법재판소 판단 필요. 대선 실시 결정은 미발표.",
+              "source": "K-News",
+              "url": "https://knews.kg/2026/12/31/tokaev-s-ponimaniem-vosprinyal-predlozhenie-provesti-dosrochnye-prezidentskie-vybory"
             }
           ]
         }
@@ -178,14 +183,27 @@
       "title": "⑤ 오늘 확인할 것",
       "items": [
         {
-          "tag": "[타지키스탄]",
+          "tag": "[한국·키르기스스탄]",
           "countries": [
-            "타지키스탄"
+            "한국",
+            "키르기스스탄"
           ],
-          "title": "은행 사이버공격 공식 발표 여부",
+          "title": "후임 주키르기즈 대사 발표",
           "bullets": [
             {
-              "text": "타지키스탄 국립은행 명의 공식 발표(피해 은행 범위·데이터 유출 여부·서비스 정상화 시점) 확인 필요."
+              "text": "외교부 공관장 인사의 후임 주키르기즈 대사 발표 여부와 김광재 대사 이임 일정 확인 필요."
+            }
+          ]
+        },
+        {
+          "tag": "[키르기스스탄]",
+          "countries": [
+            "키르기스스탄"
+          ],
+          "title": "석탄 수출 금지 시행일",
+          "bullets": [
+            {
+              "text": "석탄 도로 수출 금지 내각 결의 원문의 서명일·시행 기간 공개 여부 확인 필요."
             }
           ]
         },
@@ -195,22 +213,10 @@
             "러시아",
             "우크라이나"
           ],
-          "title": "잔여 포로 교환·신년 휴전 이행",
+          "title": "신년 휴전·추가 포로 교환",
           "bullets": [
             {
-              "text": "12.31 잔여 350명씩 교환 실행 여부와 48시간 신년 휴전 준수 여부 확인 필요."
-            }
-          ]
-        },
-        {
-          "tag": "[카자흐스탄]",
-          "countries": [
-            "카자흐스탄"
-          ],
-          "title": "조기 대선 제안 후속 결정",
-          "bullets": [
-            {
-              "text": "아디레트당 제안에 대한 토카예프 대통령 반응·선거 일정 공식화 여부 확인 필요."
+              "text": "48시간 신년 휴전 종료 후 교전 재개 여부와 1.7 전후 추가 포로 교환 일정 확인 필요."
             }
           ]
         }
@@ -218,9 +224,10 @@
     }
   ],
   "notes": [
-    "① 한국 관련: 수집 구간 내 한–키르기스·한–타지키스탄 고위급 면담·협력 문서·대사 인사 신규 발표 미확인(최근 건은 12.16 비슈케크 비즈니스 조찬, 12.17 두샨베 '타지키스탄–한국 2026' 비즈니스 포럼으로 구간 밖).",
-    "원문 URL 미확인: Reuters 'Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce'(reuters.com 접근 불가로 GV Wire 재게재 URL 사용). 재게재 페이지에 게시 시각 미표시로 publishedAt은 게재일(12.30, 미 태평양시) 시작 시각 기준 기재.",
-    "US News(Reuters/AP 재게재) 페이지 응답 없음으로 1회 시도 후 제외.",
-    "직전 보고서 후속: 키르기스 제재 위험 기업 추가 청산(24.kg 12.29 17:20 비슈케크)은 수집 구간 밖으로 제외. IMF 타지키스탄 전망 상향은 직전 보고서 기보도로 제외."
+    "원문 URL 미확인: AP 'Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners' — apnews.com 접근 불가로 ABC News 재게재 URL 사용.",
+    "Reuters 원문 접근 불가로 유가는 CNBC 기사 사용. 기사 시각 표기 불명확(12.31 EST)하나 수집 구간 내 게재로 판단.",
+    "AKIpress 다수 기사(마일루수 산업단지 2,140만 달러 계약, 라벨링 사업자 규정 등) 유료 본문으로 세부 미확인, 미수록.",
+    "Khovar 영문 페이지 404, 러시아어판으로 확인. 타지키스탄 은행 사이버공격 관련 Khovar 12.31 보도는 직전 보고서 수록 사안으로 미반복.",
+    "Asia-Plus 게시 시각은 시간대 미표기, 두샨베 시각(UTC+5)으로 기재."
   ]
 }
